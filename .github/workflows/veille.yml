@@ -1,0 +1,25 @@
+name: Veille SEO
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python veille.py
+      - run: |
+          git config user.name "veille-seo"
+          git config user.email "actions@github.com"
+          git add report.json
+          git commit -m "Veille SEO $(date -u +%Y-%m-%d)" || echo "Rien de nouveau"
+          git push
