@@ -7,7 +7,7 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr,en;q=0.8"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr,en;q=0.8", "Accept": "text/html,application/xhtml+xml", "Accept-Encoding": "identity"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.status, r.geturl(), dict(r.headers), r.read().decode("utf-8", "replace")
@@ -44,10 +44,16 @@ def main():
     out = {"run_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "sitemap_status": status, "count": len(locs), "pages": []}
     for u in locs:
-        st, final, headers, html = get(u)
-        h = Head()
-        try: h.feed(html)
-        except Exception: pass
+        tries = 0
+        while True:
+            tries += 1
+            st, final, headers, html = get(u)
+            h = Head()
+            parse_error = ""
+            try: h.feed(html)
+            except Exception as e: parse_error = repr(e)
+            if h.title.strip() or tries >= 3: break
+            time.sleep(10 * tries)
         title = " ".join(h.title.split())
         desc = h.desc[0] if h.desc else ""
         xrobots = headers.get("X-Robots-Tag", "") or headers.get("x-robots-tag", "")
@@ -64,8 +70,11 @@ def main():
         out["pages"].append({"url": u, "status": st, "final_url": final, "robots": robots,
             "title": title, "title_len": len(title), "description": desc,
             "description_len": len(desc), "og_description": h.og_desc[0] if h.og_desc else "",
-            "canonical": h.canonical[0] if h.canonical else "", "issues": issues})
-        time.sleep(1)
+            "canonical": h.canonical[0] if h.canonical else "", "issues": issues,
+            "tries": tries, "body_len": len(html), "parse_error": parse_error,
+            "server": headers.get("Server", ""),
+            "body_start": "" if title else html[:400]})
+        time.sleep(2)
     out["with_issues"] = [p["url"] for p in out["pages"] if p["issues"]]
     with open("report.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
