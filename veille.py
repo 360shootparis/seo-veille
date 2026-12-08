@@ -7,14 +7,28 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fr,en;q=0.8", "Accept": "text/html,application/xhtml+xml", "Accept-Encoding": "identity"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.status, r.geturl(), dict(r.headers), r.read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        return e.code, url, dict(e.headers or {}), ""
-    except Exception as e:
-        return 0, url, {}, "ERROR: " + repr(e)
+    import subprocess, tempfile, os
+    with tempfile.TemporaryDirectory() as d:
+        body, hdr = os.path.join(d, "b"), os.path.join(d, "h")
+        cmd = ["curl", "-sS", "-L", "--compressed", "--max-time", "45",
+               "-A", UA, "-H", "Accept-Language: fr,en;q=0.8",
+               "-H", "Accept: text/html,application/xhtml+xml",
+               "-o", body, "-D", hdr, "-w", "%{http_code} %{url_effective}", url]
+        p = subprocess.run(cmd, capture_output=True, text=True)
+        try:
+            code, final = p.stdout.strip().split(" ", 1)
+            code = int(code)
+        except Exception:
+            return 0, url, {}, "ERROR: " + (p.stderr or p.stdout)[:300]
+        headers = {}
+        if os.path.exists(hdr):
+            blocks = open(hdr, encoding="latin-1").read().strip().split("\r\n\r\n")
+            for line in blocks[-1].splitlines()[1:]:
+                if ":" in line:
+                    k, v = line.split(":", 1)
+                    headers[k.strip()] = v.strip()
+        html = open(body, encoding="utf-8", errors="replace").read() if os.path.exists(body) else ""
+        return code, final, headers, html
 
 class Head(HTMLParser):
     def __init__(self):
@@ -72,7 +86,7 @@ def main():
             "description_len": len(desc), "og_description": h.og_desc[0] if h.og_desc else "",
             "canonical": h.canonical[0] if h.canonical else "", "issues": issues,
             "tries": tries, "body_len": len(html), "parse_error": parse_error,
-            "server": headers.get("Server", ""),
+            "server": headers.get("Server", ""), "encoding": headers.get("Content-Encoding", headers.get("content-encoding", "")),
             "body_start": "" if title else html[:400]})
         time.sleep(2)
     out["with_issues"] = [p["url"] for p in out["pages"] if p["issues"]]
