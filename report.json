@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-08T09:20:23+00:00",
+ "run_utc": "2026-12-08T10:06:55+00:00",
  "sitemap_status": 200,
  "count": 100,
  "pages": [
@@ -8,13 +8,21 @@
    "status": 200,
    "final_url": "https://360shootparis.fr",
    "robots": "",
-   "title": "Photo Booth Paris | Premium Photo Booths | 360 Shoot Paris",
-   "title_len": 58,
-   "description": "Premium photo booth rental in Paris: 360, enclosed, classic, AI and roaming booths for corporate events, brand activations and weddings in Europe.",
-   "description_len": 146,
-   "og_description": "Premium photo booth rental in Paris: 360, enclosed, classic, AI and roaming booths for corporate events, brand activations and weddings in Europe.",
-   "canonical": "https://360shootparis.fr/",
-   "issues": []
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 30,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4-�%"
   },
   {
    "url": "https://360shootparis.fr/blog",
@@ -30,7 +38,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 65,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�˴�Q[�M4��4�K��M.�M4�M4��4�K��A4�M4"
   },
   {
    "url": "https://360shootparis.fr/photo-booth-360",
@@ -46,7 +59,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 265,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4����Pn�Mv|K��M5\b���_m�M5\u000f�`�'��M7�\u001dN�4כ��P�M5��n�Mx\u0004���^:�î�M7��6﫴�A{��4�\u0013n�M9��4כ��Qn�M@�[��^.�M\u0004��4�k��M��M4���MC�+��M��M5�n�MA��4�\r�\u000b�Q�M5��4�F���m�k��P}�M4�1��}v\u0004n�MD�M5����M\u001b�M5\rQ���4�L.�Mum���]\"�M4ګ��]"
   },
   {
    "url": "https://360shootparis.fr/classic-photo-booth",
@@ -62,7 +80,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 284,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4ӫ��Q[�M4��4�K��M.�M4�M4��4�K��S��M5\u000e�һM5���B\u000fؒ�4�7��M6�M5�٭�M4����^'\u0006�4�?��M4ވn�Mt�M4��4�@�0[t~���N��s��M\u0001����Nt�M5\u00179��{��@PJ�4�Ym\u001b!%��4Ӥh)���ME\u0007\t���4�3�����M|�M5\u000f���P_2���M5��4ע��M\u0004��4�\u0015\u0005�M4\u0011\r��M5\u001e���]n�M\u0001�M5��4�;��^e�\u000b�j���ME��4ӗٻM4��4�D�F۠\u0003\u000b��@C��4�\u0019�"
   },
   {
    "url": "https://360shootparis.fr/black-and-white-photo-booth",
@@ -78,7 +101,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 100,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4����]�\u001c���]����!\b+�$��M9�of*�4׉�>�4׌)\u0004���M\u0004"
   },
   {
    "url": "https://360shootparis.fr/roaming-photo-booth",
@@ -94,7 +122,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 69,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4��U:�n�MC\"r/"
   },
   {
    "url": "https://360shootparis.fr/photo-booth-ai",
@@ -110,7 +143,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 703,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�۴�Q[�M4��4�K��M.�M4�M4��4�E��MA��4�n��M:���Q\"�\t\u0018����M\u0001�}��m�:�n�Mx��4�y��M\u0005�*d��h�M5\u000e��M5�FۻM5\u000e�4�W��M4\u00168.�MD�M5\n�4ץ�j�.�Mz��4׋��AV�M4��4�N��M5\u0003}�J˴�P.�MAỴ�Nm\u0006�.�M\u0001�M4\u0016�4Ӌ��]��Lw\u0001�[�M5\u0017���M9}\u001b��A)�˴�^��k��_.B�4�P&�M5\u0003B�:����4Ӫ�@�лM5\u0016���M:&c��MA�z��M{W���]ˣ���N��\u000b��^��M7|�*����M.�M8X)@����@g�M5\u0013\u000b��M�\u0006���۴�N��M\u0001�M4ҫ�M5\t&\u0000\f���@n�M\u0001�M4��&��v~�4�N��M4��4�c.�MC�M4ӻ��_Z�Ef"
   },
   {
    "url": "https://360shootparis.fr/trading-card-photo-booth",
@@ -126,7 +164,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 85,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4ћ��Q[�M4��4�K��M.�M4�M4��4�En�MA�M5�eN��n�Mu�M5\u0006�4�{��M"
   },
   {
    "url": "https://360shootparis.fr/enclosed-photo-booth",
@@ -142,39 +185,48 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 114,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4ұ�j���M6�M4��4�[��_X��n�M5 ;��Pn�M4b�:o���4�\u0019_V�4�Q�u�y��"
   },
   {
    "url": "https://360shootparis.fr/photo-booth-in-paris",
    "status": 200,
    "final_url": "https://360shootparis.fr/photo-booth-in-paris",
    "robots": "",
-   "title": "",
-   "title_len": 0,
-   "description": "",
-   "description_len": 0,
-   "og_description": "",
-   "canonical": "",
-   "issues": [
-    "title absent",
-    "description vide"
-   ]
+   "title": "Photo Booth in Paris | Paris Photo Booth | 360 Shoot Paris",
+   "title_len": 58,
+   "description": "Photo booths in Paris: 360, Enclosed, Classic, Black & White, AI, Roaming and Trading Cards for corporate events, brand activations and weddings.",
+   "description_len": 145,
+   "og_description": "Photo booths in Paris: 360, Enclosed, Classic, Black & White, AI, Roaming and Trading Cards for corporate events, brand activations and weddings.",
+   "canonical": "https://360shootparis.fr/photo-booth-in-paris",
+   "issues": [],
+   "tries": 1,
+   "body_len": 329831,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/design-options",
    "status": 200,
    "final_url": "https://360shootparis.fr/design-options",
    "robots": "",
-   "title": "",
-   "title_len": 0,
-   "description": "",
-   "description_len": 0,
-   "og_description": "",
-   "canonical": "",
-   "issues": [
-    "title absent",
-    "description vide"
-   ]
+   "title": "Photo Booth Paris Design Options | 360 Shoot Paris",
+   "title_len": 50,
+   "description": "Bespoke backdrops, fully wrapped booths, branded overlays, custom screens and keychains: every detail of your photo booth designed around your brand.",
+   "description_len": 149,
+   "og_description": "Bespoke backdrops, fully wrapped booths, branded overlays, custom screens and keychains: every detail of your photo booth designed around your brand.",
+   "canonical": "https://360shootparis.fr/design-options",
+   "issues": [],
+   "tries": 1,
+   "body_len": 302649,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/photo-booth-for-wedding",
@@ -190,7 +242,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 88,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�;��Q[�M4��4�K��M.�M4�M4��4�L\u0007�K��M�\u0012XTv>P�M4��4�[��^��M4%"
   },
   {
    "url": "https://360shootparis.fr/photo-booth-for-a-party",
@@ -206,7 +263,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 68,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4����Q[�M4��4�K��M.�M4�M4��4�K��۴�M�M4�"
   },
   {
    "url": "https://360shootparis.fr/photo-booth-for-corporate-events",
@@ -222,7 +284,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 37,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4-˴�^�M5\u0012i�"
   },
   {
    "url": "https://360shootparis.fr/event-photography-and-videography",
@@ -238,7 +305,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 80,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4����Q[�M4��4�K��M.�M4�M4��4�En�MA�'n�Mv\u0018*\u001e��\b�KK�{"
   },
   {
    "url": "https://360shootparis.fr/about-us",
@@ -254,7 +326,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 335,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4Л��Q[�M4��4�K��M.�M4�M4��4�En�MA�M5�eN��4�dn�M|r{��PV8�.�M4�,��{��]��Mu��4ӛ�M5��4�۴�_n�M}�M5��4�۴�_n�Mu���M\u0004t*\u001d��4�� �˴�_s�\u000b+\u001e�4�;��N��M5\u0001U\u0000m�\u001b�[��_\u0015Tk��P�;۴�N��My�M5����MD�������Myz+��_{��_���d{��PYoJ��M5\u000e��\n�4׭��K��P�����M.�M8�\r*=˴�N\u0017��4צګ[}�#��M>�M4�T��\u001cˋ��M���4�\u001b��A&I��\u001b��}��.�ME�M4��4�K��_n�M6�M5��"
   },
   {
    "url": "https://360shootparis.fr/scribble-booth-paris",
@@ -270,7 +347,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 82,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4����P�X�T\u000e.�QU_�M5\u0016k�\u001b<<�"
   },
   {
    "url": "https://360shootparis.fr/photo-booth-cannes",
@@ -286,7 +368,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 170,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4\r˴�Q&�i��MD\"�4ӄ\u000f��n�My��E�M4�D+�;.���>�4�[��^P��4�\u0003��Mt����Mx�M5\u0014ւ��4ӆ��U.�MB�k��^.�M\u0004��4ӧn�M;ފ�B��IOԻM4��4ӿ��M6:�Vf�4�~-\u001e�4���雴�M��MC���N�惮�M;"
   },
   {
    "url": "https://360shootparis.fr/photo-booth-lyon",
@@ -302,7 +389,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 642,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�\u001b��Q[�M4��4�K��M.�M4�M4��4�K��4�So�c��M\u0004\u0002�4�g\u0013�M5\u000e�{ݛ��M��C\u000b�M5��4�D^�M5\u0007��]��Mx�\u0013�M5�'0�M5��4�\u001bn�M:�M5��4�G��M\u0001�M5\u0016\u0014��MBׇ��M\u0004~�{���4ӴTf�4�N�7���M��M4��\u0001�M5��MJ����M\u0004P�-�͠����M9� \u001f�۴�N.�M;���:�4�9.�M7�M4؁�r�4�K��Mt-�m�M5���n �\\.�M9}�5�[��_+�M4݋��]p�\u0014�����Mu�p��M5��4ט\u0018�T3��n�4�u��+��M}^�4�[��M��M4ٱ\u000b\u0004m�J�4ӻ��M�N�4�˴�_\u001aܛ��PP��.�MzF�4ӫb:�4�\u001b��PZ��4�yE��4�NX��4Ӌo�M5��4�Cg"
   },
   {
    "url": "https://360shootparis.fr/photo-booth-marseille",
@@ -318,7 +410,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 125,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4л��Q[�M4��4�K��M.�M4�M4��4�K�+��]��MC���xo��\b2J�4Ӑ�NS��Mx�K��P��M}��K�Kn�MCg���N�R�4ӻn�M|�M5�\u0006�"
   },
   {
    "url": "https://360shootparis.fr/location-photobooth-premium-a-paris",
@@ -334,7 +431,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 163,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�\u001b��Q[�M4��4�K��M.�M4�M4��4�C,|���M\u0005@���_[\u0001��~x�V��y��K��Nn�M4�M5����\u001b��Q.�ME��4�W��M5��4�u2�in�MD����4�\u001b��N�\u0014\u0015Z�+xPj+�$�M5韊�M4��.�M:"
   },
   {
    "url": "https://360shootparis.fr/photobooth-360-paris",
@@ -350,7 +452,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 142,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4����P_0O�\u0007\u000b��P0�M4�ܹ;y\u0018\b\u0003��M4�<f�M4��4�k��]\u001b�M4��H|;��]��޻M4\u0016�4�y��M\u0001V�4ӝ.�ME�M5\u0002{��^"
   },
   {
    "url": "https://360shootparis.fr/photobooth-classique-paris",
@@ -366,7 +473,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 133,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�k��Q[�M4��4�K��M.�M4�M4��4�K�|˴�Me�[��N��M7v\u000b2c�?�M4�\u000b��^ϻM5�\u001eݬ\u001b��N�����Muz�4�W�M4��4�;��N[V�4�`n�M|M�"
   },
   {
    "url": "https://360shootparis.fr/photobooth-noir-blanc-paris",
@@ -382,7 +494,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 121,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4ӻ��Q[�M4��4�K��M.�M4�M4��4�K��MA\u001d�.�M9�{��^�3�?�M4�u\u000fR�4׈��M4\u0016\u0002��ME�\u0010n�My�\u0002\u0006�M4�{��Q\u0011�M5\u0000\u0013~"
   },
   {
    "url": "https://360shootparis.fr/photobooth-mobile-paris",
@@ -398,7 +515,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 80,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4����P|X���MG��4ׂ\u0004�M4�I�"
   },
   {
    "url": "https://360shootparis.fr/photobooth-ia-paris",
@@ -414,7 +536,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 125,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4����PGq\u0001)\u001e�4ױ�����@n�M6>�4ӕ.�My\u001d\u000b�W.N�/��M\u0001wi�F�4׫v�m��m�\u001a\n��M9\u0006�4Ӷ�"
   },
   {
    "url": "https://360shootparis.fr/photobooth-trading-card-paris",
@@ -430,7 +557,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 92,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4u+I��4�\t��f?:�4�-\u0005�M5�\u000b��^.�MxP9�'^[�M5�\u0019���_�M4��4�Hn����]��M\u0001K�"
   },
   {
    "url": "https://360shootparis.fr/cabine-photobooth-paris",
@@ -446,7 +578,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 106,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�;��Q[�M4��4�K��M.�M4�M4��4�C0\u001d���M5��4�Q�t��n�4�F/�-���M4�y��M4�k��Qp#=A/~�"
   },
   {
    "url": "https://360shootparis.fr/scribble-booth",
@@ -462,7 +599,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 79,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4��1�rn�M8�M4�[��Pᖉn�M:"
   },
   {
    "url": "https://360shootparis.fr/photobooth-paris",
@@ -478,20 +620,33 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 166,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4-�n�M8�M5�c&�yn�MA��n�MCN�n�M5�P��M5��Q��4׻��M��My��^�M5\u0011Q\u0014�M5�|g����^?f�4ל�H�n�M\u0001�M4��M5\n�4�r��Mu\\,��M:�M5�U��j����)\u0017.�M|�z~\u0000�n�My�\u0000#2�n�"
   },
   {
    "url": "https://360shootparis.fr/options-personnalisation-photobooth",
    "status": 200,
    "final_url": "https://360shootparis.fr/options-personnalisation-photobooth",
    "robots": "",
-   "title": "Options de Personnalisation Photobooth | 360 Shoot Paris",
-   "title_len": 56,
-   "description": "Découvrez nos Toiles de fond sur-mesure, branding et designs personnalisés pour mariages, soirées et évènements corporate à Paris.",
-   "description_len": 130,
-   "og_description": "Découvrez nos Toiles de fond sur-mesure, branding et designs personnalisés pour mariages, soirées et évènements corporate à Paris.",
-   "canonical": "https://360shootparis.fr/options-personnalisation-photobooth",
-   "issues": []
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 42,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4.�4�z�cn�{��P\u000e"
   },
   {
    "url": "https://360shootparis.fr/a-propos",
@@ -507,7 +662,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 415,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�˴�Q[�M4��4�K��M.�M4�M4��4�B��M5\bl[V�4�k��@E�M4��4ӫ��N.�M6�M5��4�DL��\u0010P�޻M4��4�F�����MC�k��Q�M5\u0013;��M.�M;\u000e�4�K��Q.�Mu�M5\u0012�4�K��Q.�MD�M5\u0012�4�K��As��4�\u0010��M6r�4�[��M�쫴�M��MC��4�[��Q^��B�{��].�M6�K��^g��4�K��]��k��Nϛ��Mv����4�Kn�MC�4�ӛ��^.�M@f���˴�_\"�|\u000fn�4�{��^�B[��P��M5\u0002�4�K��Mn�M5�M5�\u0006.�MC�M5�\u000b��]%�M5զ_����M\u0005\t��M5\u0014�߉Y\u0019E[��MAj�4�FhR�4׈\u0018�\u0019�Ϥ�M5\u0002�4�\u00107�M5��4�k��]\u0014@���P��۴�M�"
   },
   {
    "url": "https://360shootparis.fr/photographe-videaste-evenementiel-paris",
@@ -523,7 +683,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 210,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4����Q[�M4��4�K��M.�M4�M4��4�L.�MA�AɻM5�G���������n�M4��!\\\u001b��Mn�Mx�\u001d��M4���M��MB:{��^��M:�{��M����]9�M4�;��^.�Mt�M4�?»M4��4�\u001f�.�4�k��M��M4�\u0005w?�\u001f�M4ꫴ�_n�Mt�/n�Mv)��=�~�g�d!��MA�M5�\u0017�"
   },
   {
    "url": "https://360shootparis.fr/photobooth-mariage-paris",
@@ -539,7 +704,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 146,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4-�\u000b�i��^���4�Z��M5�9��Iȼ�>��4�;��^�n�4�@ӻM4\u0006�.�MC�˴�]��M{�M5ݻ��N��M4��<W���4ӎ��M:�M5��4�y\u001c�\u000b��^n�M\u0004�/��m��MD����My�M4��"
   },
   {
    "url": "https://360shootparis.fr/photobooth-soiree-anniversaire-paris",
@@ -555,7 +725,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 177,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4Ь.�MA\u001bA�c\u001b��^.�MD�M4�\u000b��]�,���MD�M4��4�T��:���M4��4ׁ�M5�g_u�Cu�/;���Q{�M5\u0012#�o+��Qc��~������M4��4�S.�M;��4�K��M��?��M8��"
   },
   {
    "url": "https://360shootparis.fr/photobooth-evenement-entreprise-paris",
@@ -571,7 +746,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 225,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4� �~h��i��\r�MK��M��~�D���]ǻM5\u0016\tæ�4ӛ��Q\u0007w辻M5�\u0007���0�M5ֻ��^��M5\u0005qn�ME��'����P[��4�k��Qwn[��^�݊��Mu�M5��4�T�\u0019\u0019��M9\u0006�4ӻUN�4��߆�4כ��QE��4�?���4�[��M0o:��M5\u0010���A'ݻ��N���4�\u001b��@n�M{�M5��4��\t�M5џ��K��An�M;[\u001b�"
   },
   {
    "url": "https://360shootparis.fr/photobooth-cannes",
@@ -587,7 +767,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 423,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4���Q[�M4��4�K��M.�M4�M4��4�B�\u001fG�\u001e�H�\u000b��M��M5\u0006�4ӈ{��\u0015�M5�{��]n���^\u0006��\u0000��n�M6�+��A.�M}�+��]��M\u0005o\u001bn�Mu����M���4�O��MuJ;��Ne��4��N]���Qm��4�K��N>�M5�+&ȗ~��4�T�g��:�w�*�����ME�M5\u0016�4�B�:�4�(�M5\n�4�[��^��M5��4�K��P�b�4�\\\u001f��F뫴�P|ݶC�\ry�M5\u0005�;��4��ԡ���M5>�4Ӕ�F���N.�MC�M4�GĪ�4ӽ[�M5�ydg�M5\u000e�4Ө)��4ӻ��AB�M5��J�M5�'�۫��_\u001f����PG�M4뜻�M5�x.R��M4�M4\u0016���P�g{��P$�M5ዴ�P:al��M4��4�\u001b��Ag�M5\u0011"
   },
   {
    "url": "https://360shootparis.fr/photobooth-lyon",
@@ -603,7 +788,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 191,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�;��Q[�M4��4�K��M.�M4�M4��4�C\u0016�M5\u0007E��M5\u00057���!��M7:=���/�M5\f�v�M5\u0015�ݻM4��4�%,\u000f���M:�{��Mn�MCx\u0012n�M|�M5ے[�M4գ�\n�4ӏ��0B\u0012��\f9�.�4�K��]�\n�4�K��^ D5_y��u�[��4Ӭ�o�_��oLY"
   },
   {
    "url": "https://360shootparis.fr/photobooth-marseille",
@@ -619,7 +809,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 440,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4-->�i�rd�I�n�ME�M5\u0016���Mp�[��Nn�M8�M5�\u0017J\u001f��_.�M4�3�����M5�+��M��M\u0004\u0005@��M5\u0014���M�\f\u0000D�0�\u0002�4�lr�{��P�f�.�M\u0004��4זn�M\u0004�\u0018��Mu@K��P��M4�3��ME�{��_ E�)�r��My�M5��4Ӊ�/\u001a��M|k��͋��_\b\u0012��MF�M5��4ӻ��N��M4��4�Dn�M\u0005��4�\u001f�\u0004\u001f.�M9�M4�+��M�\n_���\u0016�4�k��N��M5�M4��4�A��M5\u000e�4�۴�]���4�\u0011��M5\u0001��n^Ӣ�4�k��^�\u0016�4�j�]$���\f�M5�a��M;�M4\u0006�4׫��PT�v\u0014�M5�\u0013US:؈�n�M}��4�\u001b��Mn�MD�M5�K��N.�M8J�4Ӊn�M|�M5\t\u0005n�M}�M4\u0016�.�"
   },
   {
    "url": "https://360shootparis.fr/blog/the-roaming-photobooth-why-the-best-event-photos-happen-when-you-stop-posing",
@@ -635,7 +830,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 177,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4ӛ��Q[�M4��4�K��M.�M4�M4��4�L�[��1�n�MB�B0�1�.{��An�ME�M4\u0012���M4��4ӂ.�MB#��Mn�M5��4��߻M4��4�|?�M5\u0015�N�ɮ�MB��4�|%�ڮ�M|�M5��4Ӿ��M5Լa�_�M4�\u0019%\u0006�4יۖ�4�[��A"
   },
   {
    "url": "https://360shootparis.fr/blog/the-enclosed-photobooth-how-a-sit-in-booth-brought-vintage-magic-to-a-chateau-wedding",
@@ -651,20 +851,33 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 298,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�{��Q[�M4��4�K��M.�M4�M4��4�L֡B��MB�M5\u000f���N�����AA�M5��q����MG\"�4�i��M|M��M|�M4�\f���4�[��^��M4\u0017�x�\fe3\u001e��M7��4�I��Mw�]n�ME�M5ݴ��M5��4ӫ��_x�M5��4�[��P.�M\u0001�\u0019t���5��}���]��M5\u000e�4�۴�].�Myo�ŻM4\u0006\\��M5\u0002�4�KFz�4Ӑ7�6lU[n�Mu\u0005|.�M6��Q9��4�;��_\u0014��4�J�6\n\u001f�M5��4��(���~i��M6�B.�MA��"
   },
   {
    "url": "https://360shootparis.fr/blog/the-scribble-booth-the-brand-activation-photo-booth-that-turns-guests-into-content-creators",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/the-scribble-booth-the-brand-activation-photo-booth-that-turns-guests-into-content-creators",
    "robots": "",
-   "title": "Scribble Booth: Brand Activation Photo Booth in Paris",
-   "title_len": 53,
-   "description": "The Scribble Booth turns guests into content creators: they write on a giant branded screen and leave with a shareable video. Made for brand activations.",
-   "description_len": 153,
-   "og_description": "The Scribble Booth turns guests into content creators: they write on a giant branded screen and leave with a shareable video. Made for brand activations.",
-   "canonical": "https://360shootparis.fr/blog/the-scribble-booth-the-brand-activation-photo-booth-that-turns-guests-into-content-creators",
-   "issues": []
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 73,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�>���<��.�MD&�4׋"
   },
   {
    "url": "https://360shootparis.fr/blog/custom-trading-cards-the-ai-photo-activation-that-turns-every-guest-into-a-collectible",
@@ -680,7 +893,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 62,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�˴�M�"
   },
   {
    "url": "https://360shootparis.fr/blog/how-international-event-agencies-and-dmcs-choose-a-photo-activation-partner-in-paris",
@@ -696,7 +914,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 83,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�[��Q[�M4��4�K��M.�M4�M4��4�O.�M6Q$���4�\r��4׻�?Q��M{"
   },
   {
    "url": "https://360shootparis.fr/blog/planning-a-product-launch-or-brand-activation-in-paris-from-abroad-what-to-know-before-you-book",
@@ -712,7 +935,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 141,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�˴�M��M5�,?�M5���6U��ME&�4׆��a��M5\u001cr,��4�k��N��M7�M4����M:�M5\u0016�4�O0��4ӳ��M5竴�A\r�M5��"
   },
   {
    "url": "https://360shootparis.fr/blog/location-cabine-photo-a-paris-guide-complet-pour-choisir-la-bonne-option-en-2026",
@@ -728,7 +956,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 137,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4��8\u001a�4�Pn�Mv�M5��m��n�M7��4ӫ��]�&����4�G��M4�M4��4�Z\b���қ��An�M@ﳮ�M{��k�M4黴�P��ݥ"
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-entreprise-a-paris-le-guide-pour-choisir-la-bonne-animation-en-salon-professionnel-ou-seminaire",
@@ -744,7 +977,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 64,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�k��Q[�M4��4�K��M.�M4�M4��4�L��MA�"
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-vintage-a-paris-comment-un-photobooth-sur-mesure-a-transforme-un-mariage-au-chateau-de-champlatreux",
@@ -760,7 +998,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 421,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�[��Q[�M4��4�K��M.�M4�M4��4�O��\u0006�M5\u0014\u001b��]�O\u001bn�� �M4��4ӂ\bVx��M4��4�K��Pn�M:����]n�MA�M4�Ϯ�M7�M4�-\u001b�M5\u0015\u000b\u001a��4�;��_Bi���M:�+��N��M:R�4�{n�MwL��Mf�M5�\u000b��P�ʫ�Կ��xR��&�M5\u000bz���4�[��Ag�M5\u00056�\u0001��M8\u001e�4�K��N�\u0005%n�ME#T�\u001b���^��{��@q͖>�M5�l����PU�M5\u0010�_�M5\u0001@.o\u001f��MC�M5�)zܻ��M��M@��4�k��@N\u0016�4�AV����^����PW�\u001a�=:��M:��4��ӻM5�˴�A.�Mu��M5\u0001i��M\u0005��x.[��Mn�MB�M5\u000b{��Mi�M4��4ӱaZ�4�k��]n�MD���;���^"
   },
   {
    "url": "https://360shootparis.fr/blog/trading-card-photobooth-a-paris-l-activation-qui-transforme-vos-invites-en-collectibles",
@@ -776,7 +1019,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 126,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�=3��R�ȳ�M5����Qc��4�\u0011��M5\u0016�4Ӯ~��4�{��N\b�M5\b�.�M5��4��߻M4��4�u��M\u0005�M5"
   },
   {
    "url": "https://360shootparis.fr/blog/enclosed-photo-booth-rental-in-paris-a-complete-guide-for-corporate-events-and-destination-weddings",
@@ -792,7 +1040,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 102,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�=\u0016�D��M5\b���MD&�4׆g��4��­+��N.�M;�M4��4�G߻M4"
   },
   {
    "url": "https://360shootparis.fr/blog/soiree-de-fin-d-annee-entreprise-a-paris-3-evenements-3-approches-qui-ont-marque-les-esprits",
@@ -808,7 +1061,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 344,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�+��Q[�M4��4�K��M.�M4�M4��4�N���b�M4\u0010˴�QA�M5��4�t�\u001b\u0002�4���0ɮ�Mv�M5\t���Mt~�n�M5�M5\u0005���M7\n�4�D�|\u0007�\f\u0000ø1\u0004\u0017+��P��M@��1>z��M4\u0012vn�Mu��4����M5\u0013��M4��4�\u00063�����M|�+��Nf�M4��޻M5\r˴�N.�M;�ɮ�MB�\n��M7r�4�[��An�M@�M5\u0004\u0014��\u001b��@`���M�\u0018�RR�4�R=�M5��4׻��Q.�Mz��4�\rٻM5�Y(�M5\u0016�4ӵH<O��MD��ᛛ��N>�M5\u0012[��Q\u001a�M4��4�_���4Ӷ��Mu\u0016Z'�+��A.�MC�����O�"
   },
   {
    "url": "https://360shootparis.fr/blog/animation-photobooth-entreprise-a-paris-etude-de-cas-crocs-photobooth-mobile-et-scribble-booth-combines",
@@ -824,7 +1082,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 216,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�<�z\u0012�>���QG����M/�M5\u0011����VS���N��M4!���An�MB���m���Q\u0015�x.�MD����M5��4�\n�X���M4\u0012uƶ�=Z�4�\u0017��M7�M5\u0011w��Mzp����4�[��_7�M5\n:��\u0016\\�M5�6~�M5\rmȻM5�Xk�M5\u0002�4׿��M:V�4�KS\u0019�"
   },
   {
    "url": "https://360shootparis.fr/blog/photo-booth-paris-the-complete-2026-guide-for-international-clients-planning-an-event",
@@ -840,7 +1103,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 62,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4Ћ��Q[�M4��4�K��M.�M4�M4��4�O.�M6"
   },
   {
    "url": "https://360shootparis.fr/blog/inside-nba-summer-house-paris-how-a-fully-wrapped-photo-booth-outperformed-every-other-activation-at-the-launch",
@@ -856,7 +1124,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 258,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�K��M��M5\u0010�8�1�.y~~�4�`\t�c��M4L`�M5\u0014�<��4�˴�Qn�M\u0004�M5�\u0014��X���4�\u0007�o\u001fj�M5��4�K��N���.�M}�M5뫴�P�˴�M���4�H�M5\u0005{��M��M5�\u0003��M@�ڮ�M8��ʞ�4׫��N��ME�M5\u0006���MC�M5��4�I.�MA��4�h�B���Myߚ��MB�W�n�4�Tx\b��\n�4ӿûM4�{��Q"
   },
   {
    "url": "https://360shootparis.fr/blog/a-pre-wedding-boat-party-in-paris-running-a-360-photo-booth-on-moving-water",
@@ -872,7 +1145,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 63,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�\u000b��Q[�M4��4�K��M.�M4�M4��4�O.�M6"
   },
   {
    "url": "https://360shootparis.fr/blog/expcon-paris-how-a-custom-photo-booth-helped-drive-425-leads-at-a-1-000-person-real-estate-conference",
@@ -888,23 +1166,30 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 304,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4ӭ.�M6R���P\u0012����M;���-���Ab����4ӫM��4�\u001b��M��M:�M4��4�G߻M4��4�Oi2�4Ӷ.�M9\u000b�¡����:��n�Mv�M5\u0016�4ӫ��^\u0018\n۴�]��M@����M�J�4�\\\\\u0002υ����M:�M5\u000b��f�4Ӡ\bL)��k��N5�M4\u0016�4�\u0000.�M4�M5ӟ��4׻��]n�M5�M5�\u0014Ɵ;��]n�M5��4ןu��4Ӑ��M4j\u001b��QY]��Pn�MD�X�5@~�z�M5��4��.�MBѕg�-.�MC\u0014\n��Mt�"
   },
   {
    "url": "https://360shootparis.fr/blog/corporate-photo-booth-in-paris-how-to-choose-the-right-activation-for-a-trade-show-or-seminar",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/corporate-photo-booth-in-paris-how-to-choose-the-right-activation-for-a-trade-show-or-seminar",
    "robots": "",
-   "title": "",
-   "title_len": 0,
-   "description": "",
-   "description_len": 0,
-   "og_description": "",
-   "canonical": "",
-   "issues": [
-    "title absent",
-    "description vide"
-   ]
+   "title": "Corporate Photo Booth in Paris: Trade Show & Seminar Guide",
+   "title_len": 58,
+   "description": "Corporate photo booth in Paris: how to choose the right format for your trade show, seminar, or product launch, and what to check before booking.",
+   "description_len": 145,
+   "og_description": "Corporate photo booth in Paris: how to choose the right format for your trade show, seminar, or product launch, and what to check before booking.",
+   "canonical": "https://360shootparis.fr/blog/corporate-photo-booth-in-paris-how-to-choose-the-right-activation-for-a-trade-show-or-seminar",
+   "issues": [],
+   "tries": 1,
+   "body_len": 137662,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/corporate-photo-booth-activation-in-paris-crocs-case-study-roaming-booth-and-scribble-booth-combined",
@@ -920,7 +1205,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 63,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4����Q[�M4��4�K��M.�M4�M4��4�O.�M6"
   },
   {
    "url": "https://360shootparis.fr/blog/nba-summer-house-paris-comment-un-photobooth-full-black-avec-toile-personnalisee-a-eclipse-toutes-les-autres-activations",
@@ -936,7 +1226,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 626,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4����Q[�M4��4�K��M.�M4�M4��4�L��c�+01�.w~�{��M��M8\"R>�M4��4�].�M4�M4�~��MC�M4��z�4�+��N3�M5\u0016�4�])\u0016�4ה��Mt�M4�۴�A_\n\u001b��M4��4�zn�M5��4�\u001a?�M4���Pk��n�M8��4�k��N^�M4��4�Z��[��_o�M5\u0016�4�Φ�M5\u0002�4�\u0019n�M6��+B�4ם��MyJ�4�\\��M5�k��_-\u001d�.�MD�M5�n�M6�۴�^��M5\u0003���^ZUX\f��4Ӏ��M:�M5����N[\u0003鿣�_��4׋��Pn�M\u0005�,ܭ&��My|�.�My��4�\u0003\\�M5��4�\u001b��P��Mz��4ө��ME�+��_.�M7����P\b���\u001a�\u0013�K��ۮ�M@OX���4�_���4ׄ��Mx"
   },
   {
    "url": "https://360shootparis.fr/blog/expcon-paris-comment-une-cabine-photobooth-sur-mesure-a-genere-425-leads-pour-un-salon-immobilier-de-1000-personnes",
@@ -952,7 +1247,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 262,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�K��Q[�M4��4�K��M.�M4�M4��4�L�M5�\u0019��M�f[���4ӛ��M-��4�z��Mx��4�T��My�\u001b��Pn�Mw��4ק0�M4�+n�M:����M|7\u000b��P4�M5��4�\u001e\u0006�M5\n�4�0�o�.�M}�M5���M4מ��Mt�F��MA^�4�>��M|Z�4�\t\u001d��4Ӌ\u001f����Mz�M4��/��4�;��_.�M\u0004�In�M6�\u0014+��4ם���4�)%~�4Ӌ��]n�M6\u0006\u001b��AH����P["
   },
   {
    "url": "https://360shootparis.fr/blog/une-soiree-pre-mariage-sur-la-seine-faire-tourner-un-photobooth-360-sur-l-eau",
@@ -968,12 +1268,35 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 188,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4Ӭ���\f/���M;�\u000b��Q\t�M5���M;;{��M��M8\"�4�*��M4��4�].�M4�M4�~��M\u0005�M5\u000f?N���MB\u0016�4�˴�]u�nn�Mt�M4�۴�AL�\u0000��M5\u0006�4�\u000b��N��M5����M�M4�˴�AqI�\u001f�?)"
   },
   {
    "url": "https://360shootparis.fr/blog/porsche-s-poissy-launch-how-a-360-photo-booth-turned-into-a-repeat-booking",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/porsche-s-poissy-launch-how-a-360-photo-booth-turned-into-a-repeat-booking",
+   "robots": "",
+   "title": "Porsche Poissy Launch: A 360 Photo Booth Booked Again",
+   "title_len": 53,
+   "description": "How 360 Shoot Paris delivered a fully branded 360 Photo Booth for Porsche's Poissy launch and turned a one-off event into a repeat client relationship.",
+   "description_len": 151,
+   "og_description": "How 360 Shoot Paris delivered a fully branded 360 Photo Booth for Porsche's Poissy launch and turned a one-off event into a repeat client relationship.",
+   "canonical": "https://360shootparis.fr/blog/porsche-s-poissy-launch-how-a-360-photo-booth-turned-into-a-repeat-booking",
+   "issues": [],
+   "tries": 1,
+   "body_len": 131150,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
+  },
+  {
+   "url": "https://360shootparis.fr/blog/global-real-estate-conference",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/global-real-estate-conference",
    "robots": "",
    "title": "",
    "title_len": 0,
@@ -984,97 +1307,117 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
-  },
-  {
-   "url": "https://360shootparis.fr/blog/global-real-estate-conference",
-   "status": 200,
-   "final_url": "https://360shootparis.fr/blog/global-real-estate-conference",
-   "robots": "noindex, nofollow",
-   "title": "GLOBAL REAL ESTATE CONFERENCE",
-   "title_len": 29,
-   "description": "A quick look inside our ExpCon Paris activation: 425 leads, one fully branded photo booth, three days.",
-   "description_len": 102,
-   "og_description": "A quick look inside our ExpCon Paris activation: 425 leads, one fully branded photo booth, three days.",
-   "canonical": "https://360shootparis.fr/blog/global-real-estate-conference",
-   "issues": [
-    "noindex"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 115,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�+��Q[�M4��4�K��M.�M4�M4��4�L֡D��Mv����AA�M5��Ǧ����4�B.�M8��V\u0006�4�[��Mt�M4��4ӭ�:�4�/=v"
   },
   {
    "url": "https://360shootparis.fr/blog/a-golden-chateau-celebration",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/a-golden-chateau-celebration",
-   "robots": "noindex, nofollow",
-   "title": "A GOLDEN CHÂTEAU CELEBRATION",
-   "title_len": 28,
-   "description": "A gold and beige wedding at Château du Grand Lucé: custom vintage filters, unlimited prints, and a guestbook filled.",
-   "description_len": 116,
-   "og_description": "A gold and beige wedding at Château du Grand Lucé: custom vintage filters, unlimited prints, and a guestbook filled.",
-   "canonical": "https://360shootparis.fr/blog/a-golden-chateau-celebration",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex"
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 122,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�>��ذ�M5\u0010���^ �M5\u0012�4�\u0015�M4��oJ�4Ӌ��N��M7�M4����M:�+N��4׎��M\u00046�4�W�"
   },
   {
    "url": "https://360shootparis.fr/blog/a-vip-launch-in-the-heart-of-paris",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/a-vip-launch-in-the-heart-of-paris",
-   "robots": "noindex, nofollow",
-   "title": "A VIP LAUNCH IN THE HEART OF PARIS",
-   "title_len": 34,
-   "description": "A fully wrapped Classic Photo Booth at NBA Summer House Paris, delivering 100% digital content shared within 24 hours by nearly every guest.",
-   "description_len": 140,
-   "og_description": "A fully wrapped Classic Photo Booth at NBA Summer House Paris, delivering 100% digital content shared within 24 hours by nearly every guest.",
-   "canonical": "https://360shootparis.fr/blog/a-vip-launch-in-the-heart-of-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex"
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 62,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4���Q[�M4��4�K��M.�M4�M4��4�O.�M6"
   },
   {
    "url": "https://360shootparis.fr/blog/intimate-party-at-shangri-la-paris",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/intimate-party-at-shangri-la-paris",
-   "robots": "noindex, nofollow",
-   "title": "INTIMATE PARTY AT SHANGRI-LA PARIS",
-   "title_len": 34,
-   "description": "A Classic Photo Booth in white with a black backdrop, delivering studio-quality digital images & prints for a 30-guest wedding at Shangri-La Paris.",
-   "description_len": 147,
-   "og_description": "A Classic Photo Booth in white with a black backdrop, delivering studio-quality digital images & prints for a 30-guest wedding at Shangri-La Paris.",
-   "canonical": "https://360shootparis.fr/blog/intimate-party-at-shangri-la-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex"
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 179,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�[��Q[�M4��4�K��M.�M4�M4��4�N��M4�D���4�[��]�4�.�Mv�En�M}\u001d�\f��4�k��_\u001f�M4�K��__��4�\u001b��]�M4�˴�N.�M7���M5\b[��_\u000e�M5�[F��4�K��M��MDx&���.�M7�M4\u0006��Qn�M7�M5"
   },
   {
    "url": "https://360shootparis.fr/blog/a-launch-that-turned-into-a-lasting-partnership",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/a-launch-that-turned-into-a-lasting-partnership",
-   "robots": "noindex, nofollow",
-   "title": "A LAUNCH THAT TURNED INTO A LASTING PARTNERSHIP",
-   "title_len": 47,
-   "description": "A 360 Photo Booth installed inside Porsche's own car collection for their Poissy location launch, with a custom logo built into the platform.",
-   "description_len": 141,
-   "og_description": "A 360 Photo Booth installed inside Porsche's own car collection for their Poissy location launch, with a custom logo built into the platform.",
-   "canonical": "https://360shootparis.fr/blog/a-launch-that-turned-into-a-lasting-partnership",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex"
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 622,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�\u000b��Q[�M4��4�K��M.�M4�M4��4�M.�M6S\u0005\u0012«��P�0k��^e���M8�M4�\u000b��]�b۴�N_�M4��4�K��_\u001f�M4�<�2�4�G.�M:\n���M5�[��_\r�M4\u0014�u����].�M7�M4��4�[��M�M5\u0006�4�\u000f��M4�K��]��M\u0005��l���y۴�P\\�M5\r˴�N\u0002��&�M5\u0000˴�@l��H0���]\u001f��4�U��M9��4�K��^.�Mu�M4��4�hc\u0002�4�[��]\fp���^��M5\u0002�4�hn�MB��4�,���4����M}�M5��4�\u0016e\u0016W��Nn�M}�\u001b��P�j�4ӣb�M4��4�{��@u��㻮��\"!�M4\u0013�1[���A.�ME�M5����M\u0004:�4�J.�MD��&�\u0007�~�4�*4���}\u001b�\u000bn�M;�M5"
   },
   {
    "url": "https://360shootparis.fr/blog/a-pre-wedding-party-on-the-seine",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/a-pre-wedding-party-on-the-seine",
-   "robots": "noindex, nofollow",
-   "title": "A PRE-WEDDING PARTY ON THE SEINE",
-   "title_len": 32,
-   "description": "Running a 360 Photo Booth flawlessly on a moving boat for a pre-wedding celebration on the Seine, with a private network for instant sharing.",
-   "description_len": 141,
-   "og_description": "Running a 360 Photo Booth flawlessly on a moving boat for a pre-wedding celebration on the Seine, with a private network for instant sharing.",
-   "canonical": "https://360shootparis.fr/blog/a-pre-wedding-party-on-the-seine",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex"
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 116,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4ӭ.�M6R���Q|4�.�Mv�C\u0011�M4�qȻM4��4ӫ��M��M4}���N��;���^`����Mu~"
   },
   {
    "url": "https://360shootparis.fr/blog/corporate-holiday-party-in-paris-2-events-2-approaches-that-left-a-mark",
@@ -1090,7 +1433,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 62,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4Л��Q[�M4��4�K��M.�M4�M4��4�O.�M6"
   },
   {
    "url": "https://360shootparis.fr/blog/the-best-photo-booth-experiences-in-paris-a-complete-guide",
@@ -1106,7 +1454,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 58,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�\u001b��Q[�M4��4�K��M.�M4�M4��4�"
   },
   {
    "url": "https://360shootparis.fr/blog/a-7-day-turnaround-in-cannes-how-armaf-s-360-photo-booth-activation-reached-their-own-official-account",
@@ -1122,7 +1475,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 58,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�"
   },
   {
    "url": "https://360shootparis.fr/blog/an-outdoor-360-photo-booth-built-in-7-days-for-the-abm-experience-solutions-ax-awards-2026",
@@ -1138,7 +1496,12 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 59,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�+��Q[�M4��4�K��M.�M4�M4��4�M"
   },
   {
    "url": "https://360shootparis.fr/blog/a-wedding-photo-booth-at-chateau-de-villette-how-a-rear-screen-told-alice-matthew-s-love-story",
@@ -1154,68 +1517,96 @@
    "issues": [
     "title absent",
     "description vide"
-   ]
+   ],
+   "tries": 3,
+   "body_len": 502,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�?.�Mv9[��Q.�MwJ���Mu�M5�)���4ױ��M6\u001cr*����M4�M5��4�K��A|��4Ӽ.�M|�M5\u0016�4�K��_1H��I��M4�[��ME��$ן\";Q,\n�4����M\u0001R\u000b��N���\u001b��^��MAr�4�7.�M8�M4�7\f��4�c,�\u0007�����]\u001f��4�Z.�M9��4�K��M-Li�\u0014K��N߰���^�ǫ��N}����M|~M���4ӻ�\bze[7n�4�wڻM4�˴�@u���M5\r�n�Mv�M4\u0016˴�]n�MD�M5\u0010\u001dw\n�'�M5�\\4}{��N��MD�z˲k��M����૴�]\u001c�[��]\u001f�pn�M\u0004�Z��Mwh_Z~�4�˴�]n�M|��4�Bs��4�s.�M\u0001\u0012�4�{��P\u0016?�P�"
   },
   {
    "url": "https://360shootparis.fr/blog/conference-immobilier-internationale",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/conference-immobilier-internationale",
-   "robots": "noindex, nofollow",
-   "title": "CONFÉRENCE IMMOBILIÈRE INTERNATIONALE",
-   "title_len": 37,
-   "description": "Dans les coulisses de notre activation ExpCon Paris : 425 leads, une cabine photo personnalisée, trois jours.",
-   "description_len": 109,
-   "og_description": "Dans les coulisses de notre activation ExpCon Paris : 425 leads, une cabine photo personnalisée, trois jours.",
-   "canonical": "https://360shootparis.fr/blog/conference-immobilier-internationale",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex"
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 109,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4ӻ��Q[�M4��4�K��M.�M4�M4��4�L�*�4�&&�{��P�0۴�^�\u0019\u001b��@l��4׸.�M6\u001c�.�Mv��4׉��M5N�4י�"
   },
   {
    "url": "https://360shootparis.fr/blog/mariage-dore-au-chateau",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/mariage-dore-au-chateau",
-   "robots": "noindex, nofollow",
-   "title": "UN MARIAGE DE RÊVE AU CHÂTEAU",
-   "title_len": 29,
-   "description": "Un mariage or et beige au Château du Grand Lucé : filtres vintage, impressions illimitées et un album photos bien rempli.",
-   "description_len": 121,
-   "og_description": "Un mariage or et beige au Château du Grand Lucé : filtres vintage, impressions illimitées et un album photos bien rempli.",
-   "canonical": "https://360shootparis.fr/blog/mariage-dore-au-chateau",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex"
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 106,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4��4�V��M4�M4��4�K��M.�M4�M4�>�7+��]�\u0013\u000b��A\u0014��4�;��Nȑ���M-G���.�M4�M4��4�L%�M5"
   },
   {
    "url": "https://360shootparis.fr/blog/lancement-vip-au-coeur-de-paris",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/lancement-vip-au-coeur-de-paris",
-   "robots": "noindex, nofollow",
-   "title": "UN LANCEMENT VIP AU CŒUR DE PARIS",
-   "title_len": 33,
-   "description": "Un photobooth full black pour la NBA Summer House Paris : un contenu 100% numérique, partagé en moins de 24 h par presque tous les invités présents sur place.",
-   "description_len": 158,
-   "og_description": "Un photobooth full black pour la NBA Summer House Paris : un contenu 100% numérique, partagé en moins de 24 h par presque tous les invités présents sur place.",
-   "canonical": "https://360shootparis.fr/blog/lancement-vip-au-coeur-de-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex",
-    "description 158 car."
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 256,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4�k��Q[�M4��4�K��M.�M4�M4��4�L���'��4�cM��4�[��_\u0012�M5\u0014�ֻM4\u0011o��M}\u001d�\f��4�k��_\u001f�M4�K��__�M4\u0017+��Pn�M9r�4�G.�M\u0005b�4�[��Qp6w��Mx�M4�3t��4ה��Mt�M4��4�G��M7j�4�Fn�M7��4�t��M5�p.�MC�\".�Vc�o��M@�M5\u000b���Nz��g��4ӹn�M89�t�M4��.�M9n�4�\u001b��P��M\u0005"
   },
   {
    "url": "https://360shootparis.fr/blog/mariage-raffine-au-shangri-la-paris",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/mariage-raffine-au-shangri-la-paris",
-   "robots": "noindex, nofollow",
-   "title": "MARIAGE RAFFINÉ AU SHANGRI-LA PARIS",
-   "title_len": 35,
-   "description": "Un photobooth classique avec fond noir, des copies numériques et des photos imprimées pour un mariage de 30 invités au Shangri-La Paris.",
-   "description_len": 136,
-   "og_description": "Un photobooth classique avec fond noir, des copies numériques et des photos imprimées pour un mariage de 30 invités au Shangri-La Paris.",
-   "canonical": "https://360shootparis.fr/blog/mariage-raffine-au-shangri-la-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
    "issues": [
-    "noindex"
-   ]
+    "title absent",
+    "description vide"
+   ],
+   "tries": 3,
+   "body_len": 64,
+   "parse_error": "",
+   "server": "",
+   "body_start": "�M5\u0015���M.�M4�M4��4�K��M.�M4�M4ӛ��Q[�M4��4�K��M.�M4�M4��4�L�ϻ�J��"
   },
   {
    "url": "https://360shootparis.fr/blog/un-lancement-devenu-partenariat-durable",
@@ -1230,7 +1621,12 @@
    "canonical": "https://360shootparis.fr/blog/un-lancement-devenu-partenariat-durable",
    "issues": [
     "noindex"
-   ]
+   ],
+   "tries": 2,
+   "body_len": 126781,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/soiree-pre-mariage-sur-la-seine",
@@ -1245,71 +1641,84 @@
    "canonical": "https://360shootparis.fr/blog/soiree-pre-mariage-sur-la-seine",
    "issues": [
     "noindex"
-   ]
+   ],
+   "tries": 1,
+   "body_len": 125355,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-360-cannes-armaf-tfwa",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/photobooth-360-cannes-armaf-tfwa",
    "robots": "",
-   "title": "",
-   "title_len": 0,
-   "description": "",
-   "description_len": 0,
-   "og_description": "",
-   "canonical": "",
-   "issues": [
-    "title absent",
-    "description vide"
-   ]
+   "title": "Photobooth 360 à Cannes pour Armaf | 360 Shoot Paris",
+   "title_len": 52,
+   "description": "Soirée VIP Armaf au Martinez à Cannes : un photobooth 360 sur mesure conçu en 7 jours, dont les vidéos ont été reprises sur le compte officiel Armaf.",
+   "description_len": 149,
+   "og_description": "Soirée VIP Armaf au Martinez à Cannes : un photobooth 360 sur mesure conçu en 7 jours, dont les vidéos ont été reprises sur le compte officiel Armaf.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-360-cannes-armaf-tfwa",
+   "issues": [],
+   "tries": 1,
+   "body_len": 127720,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-360-exterieur-cannes-abm-ax-awards",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/photobooth-360-exterieur-cannes-abm-ax-awards",
    "robots": "",
-   "title": "",
-   "title_len": 0,
-   "description": "",
-   "description_len": 0,
-   "og_description": "",
-   "canonical": "",
-   "issues": [
-    "title absent",
-    "description vide"
-   ]
+   "title": "Photobooth 360 en Extérieur à Cannes : AX Awards 2026 d'ABM",
+   "title_len": 59,
+   "description": "AX Awards 2026 d'ABM Experience Solutions au Palm Beach de Cannes : un photobooth 360 en extérieur, conçu et éclairé aux couleurs du lieu en 7 jours.",
+   "description_len": 149,
+   "og_description": "AX Awards 2026 d'ABM Experience Solutions au Palm Beach de Cannes : un photobooth 360 en extérieur, conçu et éclairé aux couleurs du lieu en 7 jours.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-360-exterieur-cannes-abm-ax-awards",
+   "issues": [],
+   "tries": 1,
+   "body_len": 127249,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-mariage-chateau-de-villette",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/photobooth-mariage-chateau-de-villette",
    "robots": "",
-   "title": "",
-   "title_len": 0,
-   "description": "",
-   "description_len": 0,
-   "og_description": "",
-   "canonical": "",
-   "issues": [
-    "title absent",
-    "description vide"
-   ]
+   "title": "Photobooth Classique : Mariage au Château de Villette",
+   "title_len": 53,
+   "description": "Le mariage d'Alice & Matthew au Château de Villette : un photobooth Classique noir avec écran arrière, un fond drapé beige et deux formats d'impression.",
+   "description_len": 152,
+   "og_description": "Le mariage d'Alice & Matthew au Château de Villette : un photobooth Classique noir avec écran arrière, un fond drapé beige et deux formats d'impression.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-mariage-chateau-de-villette",
+   "issues": [],
+   "tries": 1,
+   "body_len": 135224,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-360-lancement-porsche-poissy",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/photobooth-360-lancement-porsche-poissy",
    "robots": "",
-   "title": "",
-   "title_len": 0,
-   "description": "",
-   "description_len": 0,
-   "og_description": "",
-   "canonical": "",
-   "issues": [
-    "title absent",
-    "description vide"
-   ]
+   "title": "Photobooth 360 pour le Lancement Porsche à Poissy",
+   "title_len": 49,
+   "description": "Comment 360 Shoot Paris a conçu un photobooth 360 personnalisé pour l'ouverture du centre Porsche de Poissy, et en a fait une collaboration durable.",
+   "description_len": 148,
+   "og_description": "Comment 360 Shoot Paris a conçu un photobooth 360 personnalisé pour l'ouverture du centre Porsche de Poissy, et en a fait une collaboration durable.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-360-lancement-porsche-poissy",
+   "issues": [],
+   "tries": 1,
+   "body_len": 131178,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/cabine-photobooth-mariage-chateau-du-grand-luce",
@@ -1322,7 +1731,12 @@
    "description_len": 145,
    "og_description": "Au Château du Grand Lucé, une cabine photobooth habillée et des bandelettes noir et blanc ou sépia ont marqué un mariage intimiste de 35 invités.",
    "canonical": "https://360shootparis.fr/blog/cabine-photobooth-mariage-chateau-du-grand-luce",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 134956,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/adidas-asos-enclosed-photo-booth-paris-flagship",
@@ -1335,7 +1749,12 @@
    "description_len": 150,
    "og_description": "A fully branded enclosed photo booth for the adidas x ASOS launch on the Champs-Élysées: 5 days, 631 sessions, 2,264 images and a clickable shop link.",
    "canonical": "https://360shootparis.fr/blog/adidas-asos-enclosed-photo-booth-paris-flagship",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 138830,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/warlock-paris-games-week-photo-booth",
@@ -1348,7 +1767,12 @@
    "description_len": 154,
    "og_description": "Warlock: Dungeons & Dragons at Paris Games Week: a fully wrapped photo booth over 4 days, 1,038 sessions, and guests sent straight to the game's wishlist.",
    "canonical": "https://360shootparis.fr/blog/warlock-paris-games-week-photo-booth",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 143546,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/nfl-paris-game-watch-party-roaming-photo-booth",
@@ -1361,7 +1785,12 @@
    "description_len": 153,
    "og_description": "Two roaming photographers covered the NFL Paris Game watch party at Palais Brongniart: 304 portraits in 3 hours, custom NFL frame and private QR sharing.",
    "canonical": "https://360shootparis.fr/blog/nfl-paris-game-watch-party-roaming-photo-booth",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 135784,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/cabine-photobooth-adidas-asos-champs-elysees",
@@ -1374,7 +1803,12 @@
    "description_len": 142,
    "og_description": "Une cabine photobooth aux couleurs d'adidas x ASOS sur les Champs-Élysées : 5 jours, 631 sessions, 2 264 images et un lien boutique cliquable.",
    "canonical": "https://360shootparis.fr/blog/cabine-photobooth-adidas-asos-champs-elysees",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 139486,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-classique-warlock-paris-games-week",
@@ -1387,7 +1821,12 @@
    "description_len": 143,
    "og_description": "Un photobooth classique aux couleurs de Warlock à la Paris Games Week : 4 jours, 1 038 sessions et un accès direct à la liste d'attente du jeu.",
    "canonical": "https://360shootparis.fr/blog/photobooth-classique-warlock-paris-games-week",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 144701,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-mobile-watch-party-nfl-palais-brongniart",
@@ -1400,7 +1839,12 @@
    "description_len": 151,
    "og_description": "Deux photographes mobiles pour la watch party NFL au Palais Brongniart : 304 portraits en 3 h, un cadre NFL sur mesure et un partage privé par QR code.",
    "canonical": "https://360shootparis.fr/blog/photobooth-mobile-watch-party-nfl-palais-brongniart",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 136487,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-paris-le-guide-complet-2026",
@@ -1413,7 +1857,12 @@
    "description_len": 134,
    "og_description": "Location de photobooth à Paris : formats, personnalisation et organisation à distance. Le guide 2026 pour vos évènements d'entreprise.",
    "canonical": "https://360shootparis.fr/blog/photobooth-paris-le-guide-complet-2026",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 138223,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/scribble-booth-activation-de-marque-paris",
@@ -1426,7 +1875,12 @@
    "description_len": 151,
    "og_description": "Vos invités écrivent au marqueur sur une structure de plus de 2 m à vos couleurs et repartent avec leur vidéo. Le Scribble Booth, avec l'exemple Crocs.",
    "canonical": "https://360shootparis.fr/blog/scribble-booth-activation-de-marque-paris",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 129478,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-mobile-paris-photos-sur-le-vif",
@@ -1439,7 +1893,12 @@
    "description_len": 146,
    "og_description": "Le photobooth mobile va vers vos invités : photos sur le vif, envoyées par QR code en quelques secondes, tirages en option. Exemples Crocs et NFL.",
    "canonical": "https://360shootparis.fr/blog/photobooth-mobile-paris-photos-sur-le-vif",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 130936,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/meilleurs-photobooths-paris-guide",
@@ -1452,7 +1911,12 @@
    "description_len": 144,
    "og_description": "Vous comparez les photobooths à Paris ? 5 options, dimensions réelles, personnalisation et points à vérifier avant de réserver. Devis sous 24 h.",
    "canonical": "https://360shootparis.fr/blog/meilleurs-photobooths-paris-guide",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 127288,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/agences-dmc-photobooth-evenement-entreprise-paris",
@@ -1465,7 +1929,12 @@
    "description_len": 150,
    "og_description": "Agences et DMC : ce qu'il faut vérifier avant de choisir un photobooth pour un évènement d'entreprise à Paris. Équipe sur place, bilingue, références.",
    "canonical": "https://360shootparis.fr/blog/agences-dmc-photobooth-evenement-entreprise-paris",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 124638,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/lancement-de-produit-paris-activation-photo",
@@ -1478,7 +1947,12 @@
    "description_len": 144,
    "og_description": "Lancement de produit à Paris : quatre points à vérifier avant de réserver une activation photo, et les formats photobooth qui marchent le mieux.",
    "canonical": "https://360shootparis.fr/blog/lancement-de-produit-paris-activation-photo",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 125643,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-360-marine-corps-ball-paris",
@@ -1491,7 +1965,12 @@
    "description_len": 144,
    "og_description": "Photobooth 360 au bal des US Marines à l'InterContinental Paris Le Grand : cadre sur mesure, équipe de trois personnes et partage sans internet.",
    "canonical": "https://360shootparis.fr/blog/photobooth-360-marine-corps-ball-paris",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 131213,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/360-photo-booth-marine-corps-ball-paris",
@@ -1504,23 +1983,30 @@
    "description_len": 150,
    "og_description": "A 360 photo booth for the US Marine Corps Ball at InterContinental Paris Le Grand: custom overlay, a team of three and video sharing with no internet.",
    "canonical": "https://360shootparis.fr/blog/360-photo-booth-marine-corps-ball-paris",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 130837,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/photobooth-classique-wahc-grand-palais",
    "status": 200,
    "final_url": "https://360shootparis.fr/blog/photobooth-classique-wahc-grand-palais",
    "robots": "",
-   "title": "",
-   "title_len": 0,
-   "description": "",
-   "description_len": 0,
-   "og_description": "",
-   "canonical": "",
-   "issues": [
-    "title absent",
-    "description vide"
-   ]
+   "title": "Photobooth Classique au World Arabian Horse Championship",
+   "title_len": 56,
+   "description": "Photobooth Classique au Grand Palais pour le World Arabian Horse Championship : 658 photos, 239 emails collectés et impression sur place.",
+   "description_len": 137,
+   "og_description": "Photobooth Classique au Grand Palais pour le World Arabian Horse Championship : 658 photos, 239 emails collectés et impression sur place.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-classique-wahc-grand-palais",
+   "issues": [],
+   "tries": 1,
+   "body_len": 131910,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   },
   {
    "url": "https://360shootparis.fr/blog/classic-photo-booth-wahc-grand-palais",
@@ -1533,10 +2019,16 @@
    "description_len": 140,
    "og_description": "Our classic photo booth at the Grand Palais for the World Arabian Horse Championship: 658 photos, 239 emails collected and on-site printing.",
    "canonical": "https://360shootparis.fr/blog/classic-photo-booth-wahc-grand-palais",
-   "issues": []
+   "issues": [],
+   "tries": 1,
+   "body_len": 131368,
+   "parse_error": "",
+   "server": "",
+   "body_start": ""
   }
  ],
  "with_issues": [
+  "https://360shootparis.fr",
   "https://360shootparis.fr/blog",
   "https://360shootparis.fr/photo-booth-360",
   "https://360shootparis.fr/classic-photo-booth",
@@ -1545,8 +2037,6 @@
   "https://360shootparis.fr/photo-booth-ai",
   "https://360shootparis.fr/trading-card-photo-booth",
   "https://360shootparis.fr/enclosed-photo-booth",
-  "https://360shootparis.fr/photo-booth-in-paris",
-  "https://360shootparis.fr/design-options",
   "https://360shootparis.fr/photo-booth-for-wedding",
   "https://360shootparis.fr/photo-booth-for-a-party",
   "https://360shootparis.fr/photo-booth-for-corporate-events",
@@ -1566,6 +2056,7 @@
   "https://360shootparis.fr/cabine-photobooth-paris",
   "https://360shootparis.fr/scribble-booth",
   "https://360shootparis.fr/photobooth-paris",
+  "https://360shootparis.fr/options-personnalisation-photobooth",
   "https://360shootparis.fr/a-propos",
   "https://360shootparis.fr/photographe-videaste-evenementiel-paris",
   "https://360shootparis.fr/photobooth-mariage-paris",
@@ -1576,6 +2067,7 @@
   "https://360shootparis.fr/photobooth-marseille",
   "https://360shootparis.fr/blog/the-roaming-photobooth-why-the-best-event-photos-happen-when-you-stop-posing",
   "https://360shootparis.fr/blog/the-enclosed-photobooth-how-a-sit-in-booth-brought-vintage-magic-to-a-chateau-wedding",
+  "https://360shootparis.fr/blog/the-scribble-booth-the-brand-activation-photo-booth-that-turns-guests-into-content-creators",
   "https://360shootparis.fr/blog/custom-trading-cards-the-ai-photo-activation-that-turns-every-guest-into-a-collectible",
   "https://360shootparis.fr/blog/how-international-event-agencies-and-dmcs-choose-a-photo-activation-partner-in-paris",
   "https://360shootparis.fr/blog/planning-a-product-launch-or-brand-activation-in-paris-from-abroad-what-to-know-before-you-book",
@@ -1590,12 +2082,10 @@
   "https://360shootparis.fr/blog/inside-nba-summer-house-paris-how-a-fully-wrapped-photo-booth-outperformed-every-other-activation-at-the-launch",
   "https://360shootparis.fr/blog/a-pre-wedding-boat-party-in-paris-running-a-360-photo-booth-on-moving-water",
   "https://360shootparis.fr/blog/expcon-paris-how-a-custom-photo-booth-helped-drive-425-leads-at-a-1-000-person-real-estate-conference",
-  "https://360shootparis.fr/blog/corporate-photo-booth-in-paris-how-to-choose-the-right-activation-for-a-trade-show-or-seminar",
   "https://360shootparis.fr/blog/corporate-photo-booth-activation-in-paris-crocs-case-study-roaming-booth-and-scribble-booth-combined",
   "https://360shootparis.fr/blog/nba-summer-house-paris-comment-un-photobooth-full-black-avec-toile-personnalisee-a-eclipse-toutes-les-autres-activations",
   "https://360shootparis.fr/blog/expcon-paris-comment-une-cabine-photobooth-sur-mesure-a-genere-425-leads-pour-un-salon-immobilier-de-1000-personnes",
   "https://360shootparis.fr/blog/une-soiree-pre-mariage-sur-la-seine-faire-tourner-un-photobooth-360-sur-l-eau",
-  "https://360shootparis.fr/blog/porsche-s-poissy-launch-how-a-360-photo-booth-turned-into-a-repeat-booking",
   "https://360shootparis.fr/blog/global-real-estate-conference",
   "https://360shootparis.fr/blog/a-golden-chateau-celebration",
   "https://360shootparis.fr/blog/a-vip-launch-in-the-heart-of-paris",
@@ -1612,11 +2102,6 @@
   "https://360shootparis.fr/blog/lancement-vip-au-coeur-de-paris",
   "https://360shootparis.fr/blog/mariage-raffine-au-shangri-la-paris",
   "https://360shootparis.fr/blog/un-lancement-devenu-partenariat-durable",
-  "https://360shootparis.fr/blog/soiree-pre-mariage-sur-la-seine",
-  "https://360shootparis.fr/blog/photobooth-360-cannes-armaf-tfwa",
-  "https://360shootparis.fr/blog/photobooth-360-exterieur-cannes-abm-ax-awards",
-  "https://360shootparis.fr/blog/photobooth-mariage-chateau-de-villette",
-  "https://360shootparis.fr/blog/photobooth-360-lancement-porsche-poissy",
-  "https://360shootparis.fr/blog/photobooth-classique-wahc-grand-palais"
+  "https://360shootparis.fr/blog/soiree-pre-mariage-sur-la-seine"
  ]
 }
