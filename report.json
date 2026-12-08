@@ -1,0 +1,1622 @@
+{
+ "run_utc": "2026-12-08T09:20:23+00:00",
+ "sitemap_status": 200,
+ "count": 100,
+ "pages": [
+  {
+   "url": "https://360shootparis.fr",
+   "status": 200,
+   "final_url": "https://360shootparis.fr",
+   "robots": "",
+   "title": "Photo Booth Paris | Premium Photo Booths | 360 Shoot Paris",
+   "title_len": 58,
+   "description": "Premium photo booth rental in Paris: 360, enclosed, classic, AI and roaming booths for corporate events, brand activations and weddings in Europe.",
+   "description_len": 146,
+   "og_description": "Premium photo booth rental in Paris: 360, enclosed, classic, AI and roaming booths for corporate events, brand activations and weddings in Europe.",
+   "canonical": "https://360shootparis.fr/",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-360",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-360",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/classic-photo-booth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/classic-photo-booth",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/black-and-white-photo-booth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/black-and-white-photo-booth",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/roaming-photo-booth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/roaming-photo-booth",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-ai",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-ai",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/trading-card-photo-booth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/trading-card-photo-booth",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/enclosed-photo-booth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/enclosed-photo-booth",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-in-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-in-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/design-options",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/design-options",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-for-wedding",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-for-wedding",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-for-a-party",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-for-a-party",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-for-corporate-events",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-for-corporate-events",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/event-photography-and-videography",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/event-photography-and-videography",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/about-us",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/about-us",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/scribble-booth-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/scribble-booth-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-cannes",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-cannes",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-lyon",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-lyon",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photo-booth-marseille",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photo-booth-marseille",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/location-photobooth-premium-a-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/location-photobooth-premium-a-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-360-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-360-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-classique-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-classique-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-noir-blanc-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-noir-blanc-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-mobile-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-mobile-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-ia-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-ia-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-trading-card-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-trading-card-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/cabine-photobooth-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/cabine-photobooth-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/scribble-booth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/scribble-booth",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/options-personnalisation-photobooth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/options-personnalisation-photobooth",
+   "robots": "",
+   "title": "Options de Personnalisation Photobooth | 360 Shoot Paris",
+   "title_len": 56,
+   "description": "Découvrez nos Toiles de fond sur-mesure, branding et designs personnalisés pour mariages, soirées et évènements corporate à Paris.",
+   "description_len": 130,
+   "og_description": "Découvrez nos Toiles de fond sur-mesure, branding et designs personnalisés pour mariages, soirées et évènements corporate à Paris.",
+   "canonical": "https://360shootparis.fr/options-personnalisation-photobooth",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/a-propos",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/a-propos",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photographe-videaste-evenementiel-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photographe-videaste-evenementiel-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-mariage-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-mariage-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-soiree-anniversaire-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-soiree-anniversaire-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-evenement-entreprise-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-evenement-entreprise-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-cannes",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-cannes",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-lyon",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-lyon",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/photobooth-marseille",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/photobooth-marseille",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/the-roaming-photobooth-why-the-best-event-photos-happen-when-you-stop-posing",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/the-roaming-photobooth-why-the-best-event-photos-happen-when-you-stop-posing",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/the-enclosed-photobooth-how-a-sit-in-booth-brought-vintage-magic-to-a-chateau-wedding",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/the-enclosed-photobooth-how-a-sit-in-booth-brought-vintage-magic-to-a-chateau-wedding",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/the-scribble-booth-the-brand-activation-photo-booth-that-turns-guests-into-content-creators",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/the-scribble-booth-the-brand-activation-photo-booth-that-turns-guests-into-content-creators",
+   "robots": "",
+   "title": "Scribble Booth: Brand Activation Photo Booth in Paris",
+   "title_len": 53,
+   "description": "The Scribble Booth turns guests into content creators: they write on a giant branded screen and leave with a shareable video. Made for brand activations.",
+   "description_len": 153,
+   "og_description": "The Scribble Booth turns guests into content creators: they write on a giant branded screen and leave with a shareable video. Made for brand activations.",
+   "canonical": "https://360shootparis.fr/blog/the-scribble-booth-the-brand-activation-photo-booth-that-turns-guests-into-content-creators",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/custom-trading-cards-the-ai-photo-activation-that-turns-every-guest-into-a-collectible",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/custom-trading-cards-the-ai-photo-activation-that-turns-every-guest-into-a-collectible",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/how-international-event-agencies-and-dmcs-choose-a-photo-activation-partner-in-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/how-international-event-agencies-and-dmcs-choose-a-photo-activation-partner-in-paris",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/planning-a-product-launch-or-brand-activation-in-paris-from-abroad-what-to-know-before-you-book",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/planning-a-product-launch-or-brand-activation-in-paris-from-abroad-what-to-know-before-you-book",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/location-cabine-photo-a-paris-guide-complet-pour-choisir-la-bonne-option-en-2026",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/location-cabine-photo-a-paris-guide-complet-pour-choisir-la-bonne-option-en-2026",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-entreprise-a-paris-le-guide-pour-choisir-la-bonne-animation-en-salon-professionnel-ou-seminaire",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-entreprise-a-paris-le-guide-pour-choisir-la-bonne-animation-en-salon-professionnel-ou-seminaire",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-vintage-a-paris-comment-un-photobooth-sur-mesure-a-transforme-un-mariage-au-chateau-de-champlatreux",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-vintage-a-paris-comment-un-photobooth-sur-mesure-a-transforme-un-mariage-au-chateau-de-champlatreux",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/trading-card-photobooth-a-paris-l-activation-qui-transforme-vos-invites-en-collectibles",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/trading-card-photobooth-a-paris-l-activation-qui-transforme-vos-invites-en-collectibles",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/enclosed-photo-booth-rental-in-paris-a-complete-guide-for-corporate-events-and-destination-weddings",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/enclosed-photo-booth-rental-in-paris-a-complete-guide-for-corporate-events-and-destination-weddings",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/soiree-de-fin-d-annee-entreprise-a-paris-3-evenements-3-approches-qui-ont-marque-les-esprits",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/soiree-de-fin-d-annee-entreprise-a-paris-3-evenements-3-approches-qui-ont-marque-les-esprits",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/animation-photobooth-entreprise-a-paris-etude-de-cas-crocs-photobooth-mobile-et-scribble-booth-combines",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/animation-photobooth-entreprise-a-paris-etude-de-cas-crocs-photobooth-mobile-et-scribble-booth-combines",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photo-booth-paris-the-complete-2026-guide-for-international-clients-planning-an-event",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photo-booth-paris-the-complete-2026-guide-for-international-clients-planning-an-event",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/inside-nba-summer-house-paris-how-a-fully-wrapped-photo-booth-outperformed-every-other-activation-at-the-launch",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/inside-nba-summer-house-paris-how-a-fully-wrapped-photo-booth-outperformed-every-other-activation-at-the-launch",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/a-pre-wedding-boat-party-in-paris-running-a-360-photo-booth-on-moving-water",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/a-pre-wedding-boat-party-in-paris-running-a-360-photo-booth-on-moving-water",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/expcon-paris-how-a-custom-photo-booth-helped-drive-425-leads-at-a-1-000-person-real-estate-conference",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/expcon-paris-how-a-custom-photo-booth-helped-drive-425-leads-at-a-1-000-person-real-estate-conference",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/corporate-photo-booth-in-paris-how-to-choose-the-right-activation-for-a-trade-show-or-seminar",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/corporate-photo-booth-in-paris-how-to-choose-the-right-activation-for-a-trade-show-or-seminar",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/corporate-photo-booth-activation-in-paris-crocs-case-study-roaming-booth-and-scribble-booth-combined",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/corporate-photo-booth-activation-in-paris-crocs-case-study-roaming-booth-and-scribble-booth-combined",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/nba-summer-house-paris-comment-un-photobooth-full-black-avec-toile-personnalisee-a-eclipse-toutes-les-autres-activations",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/nba-summer-house-paris-comment-un-photobooth-full-black-avec-toile-personnalisee-a-eclipse-toutes-les-autres-activations",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/expcon-paris-comment-une-cabine-photobooth-sur-mesure-a-genere-425-leads-pour-un-salon-immobilier-de-1000-personnes",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/expcon-paris-comment-une-cabine-photobooth-sur-mesure-a-genere-425-leads-pour-un-salon-immobilier-de-1000-personnes",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/une-soiree-pre-mariage-sur-la-seine-faire-tourner-un-photobooth-360-sur-l-eau",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/une-soiree-pre-mariage-sur-la-seine-faire-tourner-un-photobooth-360-sur-l-eau",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/porsche-s-poissy-launch-how-a-360-photo-booth-turned-into-a-repeat-booking",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/porsche-s-poissy-launch-how-a-360-photo-booth-turned-into-a-repeat-booking",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/global-real-estate-conference",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/global-real-estate-conference",
+   "robots": "noindex, nofollow",
+   "title": "GLOBAL REAL ESTATE CONFERENCE",
+   "title_len": 29,
+   "description": "A quick look inside our ExpCon Paris activation: 425 leads, one fully branded photo booth, three days.",
+   "description_len": 102,
+   "og_description": "A quick look inside our ExpCon Paris activation: 425 leads, one fully branded photo booth, three days.",
+   "canonical": "https://360shootparis.fr/blog/global-real-estate-conference",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/a-golden-chateau-celebration",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/a-golden-chateau-celebration",
+   "robots": "noindex, nofollow",
+   "title": "A GOLDEN CHÂTEAU CELEBRATION",
+   "title_len": 28,
+   "description": "A gold and beige wedding at Château du Grand Lucé: custom vintage filters, unlimited prints, and a guestbook filled.",
+   "description_len": 116,
+   "og_description": "A gold and beige wedding at Château du Grand Lucé: custom vintage filters, unlimited prints, and a guestbook filled.",
+   "canonical": "https://360shootparis.fr/blog/a-golden-chateau-celebration",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/a-vip-launch-in-the-heart-of-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/a-vip-launch-in-the-heart-of-paris",
+   "robots": "noindex, nofollow",
+   "title": "A VIP LAUNCH IN THE HEART OF PARIS",
+   "title_len": 34,
+   "description": "A fully wrapped Classic Photo Booth at NBA Summer House Paris, delivering 100% digital content shared within 24 hours by nearly every guest.",
+   "description_len": 140,
+   "og_description": "A fully wrapped Classic Photo Booth at NBA Summer House Paris, delivering 100% digital content shared within 24 hours by nearly every guest.",
+   "canonical": "https://360shootparis.fr/blog/a-vip-launch-in-the-heart-of-paris",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/intimate-party-at-shangri-la-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/intimate-party-at-shangri-la-paris",
+   "robots": "noindex, nofollow",
+   "title": "INTIMATE PARTY AT SHANGRI-LA PARIS",
+   "title_len": 34,
+   "description": "A Classic Photo Booth in white with a black backdrop, delivering studio-quality digital images & prints for a 30-guest wedding at Shangri-La Paris.",
+   "description_len": 147,
+   "og_description": "A Classic Photo Booth in white with a black backdrop, delivering studio-quality digital images & prints for a 30-guest wedding at Shangri-La Paris.",
+   "canonical": "https://360shootparis.fr/blog/intimate-party-at-shangri-la-paris",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/a-launch-that-turned-into-a-lasting-partnership",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/a-launch-that-turned-into-a-lasting-partnership",
+   "robots": "noindex, nofollow",
+   "title": "A LAUNCH THAT TURNED INTO A LASTING PARTNERSHIP",
+   "title_len": 47,
+   "description": "A 360 Photo Booth installed inside Porsche's own car collection for their Poissy location launch, with a custom logo built into the platform.",
+   "description_len": 141,
+   "og_description": "A 360 Photo Booth installed inside Porsche's own car collection for their Poissy location launch, with a custom logo built into the platform.",
+   "canonical": "https://360shootparis.fr/blog/a-launch-that-turned-into-a-lasting-partnership",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/a-pre-wedding-party-on-the-seine",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/a-pre-wedding-party-on-the-seine",
+   "robots": "noindex, nofollow",
+   "title": "A PRE-WEDDING PARTY ON THE SEINE",
+   "title_len": 32,
+   "description": "Running a 360 Photo Booth flawlessly on a moving boat for a pre-wedding celebration on the Seine, with a private network for instant sharing.",
+   "description_len": 141,
+   "og_description": "Running a 360 Photo Booth flawlessly on a moving boat for a pre-wedding celebration on the Seine, with a private network for instant sharing.",
+   "canonical": "https://360shootparis.fr/blog/a-pre-wedding-party-on-the-seine",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/corporate-holiday-party-in-paris-2-events-2-approaches-that-left-a-mark",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/corporate-holiday-party-in-paris-2-events-2-approaches-that-left-a-mark",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/the-best-photo-booth-experiences-in-paris-a-complete-guide",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/the-best-photo-booth-experiences-in-paris-a-complete-guide",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/a-7-day-turnaround-in-cannes-how-armaf-s-360-photo-booth-activation-reached-their-own-official-account",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/a-7-day-turnaround-in-cannes-how-armaf-s-360-photo-booth-activation-reached-their-own-official-account",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/an-outdoor-360-photo-booth-built-in-7-days-for-the-abm-experience-solutions-ax-awards-2026",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/an-outdoor-360-photo-booth-built-in-7-days-for-the-abm-experience-solutions-ax-awards-2026",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/a-wedding-photo-booth-at-chateau-de-villette-how-a-rear-screen-told-alice-matthew-s-love-story",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/a-wedding-photo-booth-at-chateau-de-villette-how-a-rear-screen-told-alice-matthew-s-love-story",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/conference-immobilier-internationale",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/conference-immobilier-internationale",
+   "robots": "noindex, nofollow",
+   "title": "CONFÉRENCE IMMOBILIÈRE INTERNATIONALE",
+   "title_len": 37,
+   "description": "Dans les coulisses de notre activation ExpCon Paris : 425 leads, une cabine photo personnalisée, trois jours.",
+   "description_len": 109,
+   "og_description": "Dans les coulisses de notre activation ExpCon Paris : 425 leads, une cabine photo personnalisée, trois jours.",
+   "canonical": "https://360shootparis.fr/blog/conference-immobilier-internationale",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/mariage-dore-au-chateau",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/mariage-dore-au-chateau",
+   "robots": "noindex, nofollow",
+   "title": "UN MARIAGE DE RÊVE AU CHÂTEAU",
+   "title_len": 29,
+   "description": "Un mariage or et beige au Château du Grand Lucé : filtres vintage, impressions illimitées et un album photos bien rempli.",
+   "description_len": 121,
+   "og_description": "Un mariage or et beige au Château du Grand Lucé : filtres vintage, impressions illimitées et un album photos bien rempli.",
+   "canonical": "https://360shootparis.fr/blog/mariage-dore-au-chateau",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/lancement-vip-au-coeur-de-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/lancement-vip-au-coeur-de-paris",
+   "robots": "noindex, nofollow",
+   "title": "UN LANCEMENT VIP AU CŒUR DE PARIS",
+   "title_len": 33,
+   "description": "Un photobooth full black pour la NBA Summer House Paris : un contenu 100% numérique, partagé en moins de 24 h par presque tous les invités présents sur place.",
+   "description_len": 158,
+   "og_description": "Un photobooth full black pour la NBA Summer House Paris : un contenu 100% numérique, partagé en moins de 24 h par presque tous les invités présents sur place.",
+   "canonical": "https://360shootparis.fr/blog/lancement-vip-au-coeur-de-paris",
+   "issues": [
+    "noindex",
+    "description 158 car."
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/mariage-raffine-au-shangri-la-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/mariage-raffine-au-shangri-la-paris",
+   "robots": "noindex, nofollow",
+   "title": "MARIAGE RAFFINÉ AU SHANGRI-LA PARIS",
+   "title_len": 35,
+   "description": "Un photobooth classique avec fond noir, des copies numériques et des photos imprimées pour un mariage de 30 invités au Shangri-La Paris.",
+   "description_len": 136,
+   "og_description": "Un photobooth classique avec fond noir, des copies numériques et des photos imprimées pour un mariage de 30 invités au Shangri-La Paris.",
+   "canonical": "https://360shootparis.fr/blog/mariage-raffine-au-shangri-la-paris",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/un-lancement-devenu-partenariat-durable",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/un-lancement-devenu-partenariat-durable",
+   "robots": "noindex, nofollow",
+   "title": "UN LANCEMENT DEVENU UN PARTENARIAT DURABLE",
+   "title_len": 42,
+   "description": "Un photobooth 360 installé au cœur de la collection de voitures Porsche pour le lancement du site de Poissy, avec leur logo intégré à la plateforme.",
+   "description_len": 148,
+   "og_description": "Un photobooth 360 installé au cœur de la collection de voitures Porsche pour le lancement du site de Poissy, avec leur logo intégré à la plateforme.",
+   "canonical": "https://360shootparis.fr/blog/un-lancement-devenu-partenariat-durable",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/soiree-pre-mariage-sur-la-seine",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/soiree-pre-mariage-sur-la-seine",
+   "robots": "noindex, nofollow",
+   "title": "UNE SOIRÉE PRÉ-MARIAGE SUR LA SEINE",
+   "title_len": 35,
+   "description": "Un photobooth 360 opéré sans accroc sur un bateau en mouvement, pour une soirée pré-mariage sur la Seine, avec un réseau privé pour un partage instantané.",
+   "description_len": 154,
+   "og_description": "Un photobooth 360 opéré sans accroc sur un bateau en mouvement, pour une soirée pré-mariage sur la Seine, avec un réseau privé pour un partage instantané.",
+   "canonical": "https://360shootparis.fr/blog/soiree-pre-mariage-sur-la-seine",
+   "issues": [
+    "noindex"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-360-cannes-armaf-tfwa",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-360-cannes-armaf-tfwa",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-360-exterieur-cannes-abm-ax-awards",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-360-exterieur-cannes-abm-ax-awards",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-mariage-chateau-de-villette",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-mariage-chateau-de-villette",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-360-lancement-porsche-poissy",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-360-lancement-porsche-poissy",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/cabine-photobooth-mariage-chateau-du-grand-luce",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/cabine-photobooth-mariage-chateau-du-grand-luce",
+   "robots": "",
+   "title": "Cabine Photobooth : une Touche Vintage pour un Mariage",
+   "title_len": 54,
+   "description": "Au Château du Grand Lucé, une cabine photobooth habillée et des bandelettes noir et blanc ou sépia ont marqué un mariage intimiste de 35 invités.",
+   "description_len": 145,
+   "og_description": "Au Château du Grand Lucé, une cabine photobooth habillée et des bandelettes noir et blanc ou sépia ont marqué un mariage intimiste de 35 invités.",
+   "canonical": "https://360shootparis.fr/blog/cabine-photobooth-mariage-chateau-du-grand-luce",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/adidas-asos-enclosed-photo-booth-paris-flagship",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/adidas-asos-enclosed-photo-booth-paris-flagship",
+   "robots": "",
+   "title": "adidas x ASOS Paris: A Branded Enclosed Photo Booth",
+   "title_len": 51,
+   "description": "A fully branded enclosed photo booth for the adidas x ASOS launch on the Champs-Élysées: 5 days, 631 sessions, 2,264 images and a clickable shop link.",
+   "description_len": 150,
+   "og_description": "A fully branded enclosed photo booth for the adidas x ASOS launch on the Champs-Élysées: 5 days, 631 sessions, 2,264 images and a clickable shop link.",
+   "canonical": "https://360shootparis.fr/blog/adidas-asos-enclosed-photo-booth-paris-flagship",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/warlock-paris-games-week-photo-booth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/warlock-paris-games-week-photo-booth",
+   "robots": "",
+   "title": "Warlock at Paris Games Week: A Fully Wrapped Photo Booth",
+   "title_len": 56,
+   "description": "Warlock: Dungeons & Dragons at Paris Games Week: a fully wrapped photo booth over 4 days, 1,038 sessions, and guests sent straight to the game's wishlist.",
+   "description_len": 154,
+   "og_description": "Warlock: Dungeons & Dragons at Paris Games Week: a fully wrapped photo booth over 4 days, 1,038 sessions, and guests sent straight to the game's wishlist.",
+   "canonical": "https://360shootparis.fr/blog/warlock-paris-games-week-photo-booth",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/nfl-paris-game-watch-party-roaming-photo-booth",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/nfl-paris-game-watch-party-roaming-photo-booth",
+   "robots": "",
+   "title": "NFL Paris Game Watch Party: Roaming Photo Booth",
+   "title_len": 47,
+   "description": "Two roaming photographers covered the NFL Paris Game watch party at Palais Brongniart: 304 portraits in 3 hours, custom NFL frame and private QR sharing.",
+   "description_len": 153,
+   "og_description": "Two roaming photographers covered the NFL Paris Game watch party at Palais Brongniart: 304 portraits in 3 hours, custom NFL frame and private QR sharing.",
+   "canonical": "https://360shootparis.fr/blog/nfl-paris-game-watch-party-roaming-photo-booth",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/cabine-photobooth-adidas-asos-champs-elysees",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/cabine-photobooth-adidas-asos-champs-elysees",
+   "robots": "",
+   "title": "adidas x ASOS aux Champs-Élysées : la Cabine Photobooth",
+   "title_len": 55,
+   "description": "Une cabine photobooth aux couleurs d'adidas x ASOS sur les Champs-Élysées : 5 jours, 631 sessions, 2 264 images et un lien boutique cliquable.",
+   "description_len": 142,
+   "og_description": "Une cabine photobooth aux couleurs d'adidas x ASOS sur les Champs-Élysées : 5 jours, 631 sessions, 2 264 images et un lien boutique cliquable.",
+   "canonical": "https://360shootparis.fr/blog/cabine-photobooth-adidas-asos-champs-elysees",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-classique-warlock-paris-games-week",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-classique-warlock-paris-games-week",
+   "robots": "",
+   "title": "Warlock à la Paris Games Week : le Photobooth Classique",
+   "title_len": 55,
+   "description": "Un photobooth classique aux couleurs de Warlock à la Paris Games Week : 4 jours, 1 038 sessions et un accès direct à la liste d'attente du jeu.",
+   "description_len": 143,
+   "og_description": "Un photobooth classique aux couleurs de Warlock à la Paris Games Week : 4 jours, 1 038 sessions et un accès direct à la liste d'attente du jeu.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-classique-warlock-paris-games-week",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-mobile-watch-party-nfl-palais-brongniart",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-mobile-watch-party-nfl-palais-brongniart",
+   "robots": "",
+   "title": "Watch Party NFL au Palais Brongniart : Photobooth Mobile",
+   "title_len": 56,
+   "description": "Deux photographes mobiles pour la watch party NFL au Palais Brongniart : 304 portraits en 3 h, un cadre NFL sur mesure et un partage privé par QR code.",
+   "description_len": 151,
+   "og_description": "Deux photographes mobiles pour la watch party NFL au Palais Brongniart : 304 portraits en 3 h, un cadre NFL sur mesure et un partage privé par QR code.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-mobile-watch-party-nfl-palais-brongniart",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-paris-le-guide-complet-2026",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-paris-le-guide-complet-2026",
+   "robots": "",
+   "title": "Photobooth Paris : le guide complet 2026",
+   "title_len": 40,
+   "description": "Location de photobooth à Paris : formats, personnalisation et organisation à distance. Le guide 2026 pour vos évènements d'entreprise.",
+   "description_len": 134,
+   "og_description": "Location de photobooth à Paris : formats, personnalisation et organisation à distance. Le guide 2026 pour vos évènements d'entreprise.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-paris-le-guide-complet-2026",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/scribble-booth-activation-de-marque-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/scribble-booth-activation-de-marque-paris",
+   "robots": "",
+   "title": "Scribble Booth : l'activation de marque à Paris",
+   "title_len": 47,
+   "description": "Vos invités écrivent au marqueur sur une structure de plus de 2 m à vos couleurs et repartent avec leur vidéo. Le Scribble Booth, avec l'exemple Crocs.",
+   "description_len": 151,
+   "og_description": "Vos invités écrivent au marqueur sur une structure de plus de 2 m à vos couleurs et repartent avec leur vidéo. Le Scribble Booth, avec l'exemple Crocs.",
+   "canonical": "https://360shootparis.fr/blog/scribble-booth-activation-de-marque-paris",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-mobile-paris-photos-sur-le-vif",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-mobile-paris-photos-sur-le-vif",
+   "robots": "",
+   "title": "Photobooth Mobile : des photos sur le vif à Paris",
+   "title_len": 49,
+   "description": "Le photobooth mobile va vers vos invités : photos sur le vif, envoyées par QR code en quelques secondes, tirages en option. Exemples Crocs et NFL.",
+   "description_len": 146,
+   "og_description": "Le photobooth mobile va vers vos invités : photos sur le vif, envoyées par QR code en quelques secondes, tirages en option. Exemples Crocs et NFL.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-mobile-paris-photos-sur-le-vif",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/meilleurs-photobooths-paris-guide",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/meilleurs-photobooths-paris-guide",
+   "robots": "",
+   "title": "Les 5 meilleurs photobooths à Paris pour votre évènement",
+   "title_len": 56,
+   "description": "Vous comparez les photobooths à Paris ? 5 options, dimensions réelles, personnalisation et points à vérifier avant de réserver. Devis sous 24 h.",
+   "description_len": 144,
+   "og_description": "Vous comparez les photobooths à Paris ? 5 options, dimensions réelles, personnalisation et points à vérifier avant de réserver. Devis sous 24 h.",
+   "canonical": "https://360shootparis.fr/blog/meilleurs-photobooths-paris-guide",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/agences-dmc-photobooth-evenement-entreprise-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/agences-dmc-photobooth-evenement-entreprise-paris",
+   "robots": "",
+   "title": "Agences et DMC : choisir un partenaire photo à Paris",
+   "title_len": 52,
+   "description": "Agences et DMC : ce qu'il faut vérifier avant de choisir un photobooth pour un évènement d'entreprise à Paris. Équipe sur place, bilingue, références.",
+   "description_len": 150,
+   "og_description": "Agences et DMC : ce qu'il faut vérifier avant de choisir un photobooth pour un évènement d'entreprise à Paris. Équipe sur place, bilingue, références.",
+   "canonical": "https://360shootparis.fr/blog/agences-dmc-photobooth-evenement-entreprise-paris",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/lancement-de-produit-paris-activation-photo",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/lancement-de-produit-paris-activation-photo",
+   "robots": "",
+   "title": "Lancement de produit à Paris : ce qu'il faut savoir",
+   "title_len": 51,
+   "description": "Lancement de produit à Paris : quatre points à vérifier avant de réserver une activation photo, et les formats photobooth qui marchent le mieux.",
+   "description_len": 144,
+   "og_description": "Lancement de produit à Paris : quatre points à vérifier avant de réserver une activation photo, et les formats photobooth qui marchent le mieux.",
+   "canonical": "https://360shootparis.fr/blog/lancement-de-produit-paris-activation-photo",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-360-marine-corps-ball-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-360-marine-corps-ball-paris",
+   "robots": "",
+   "title": "Photobooth 360 au Marine Corps Ball à Paris",
+   "title_len": 43,
+   "description": "Photobooth 360 au bal des US Marines à l'InterContinental Paris Le Grand : cadre sur mesure, équipe de trois personnes et partage sans internet.",
+   "description_len": 144,
+   "og_description": "Photobooth 360 au bal des US Marines à l'InterContinental Paris Le Grand : cadre sur mesure, équipe de trois personnes et partage sans internet.",
+   "canonical": "https://360shootparis.fr/blog/photobooth-360-marine-corps-ball-paris",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/360-photo-booth-marine-corps-ball-paris",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/360-photo-booth-marine-corps-ball-paris",
+   "robots": "",
+   "title": "360 Photo Booth at the Marine Corps Ball in Paris",
+   "title_len": 49,
+   "description": "A 360 photo booth for the US Marine Corps Ball at InterContinental Paris Le Grand: custom overlay, a team of three and video sharing with no internet.",
+   "description_len": 150,
+   "og_description": "A 360 photo booth for the US Marine Corps Ball at InterContinental Paris Le Grand: custom overlay, a team of three and video sharing with no internet.",
+   "canonical": "https://360shootparis.fr/blog/360-photo-booth-marine-corps-ball-paris",
+   "issues": []
+  },
+  {
+   "url": "https://360shootparis.fr/blog/photobooth-classique-wahc-grand-palais",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/photobooth-classique-wahc-grand-palais",
+   "robots": "",
+   "title": "",
+   "title_len": 0,
+   "description": "",
+   "description_len": 0,
+   "og_description": "",
+   "canonical": "",
+   "issues": [
+    "title absent",
+    "description vide"
+   ]
+  },
+  {
+   "url": "https://360shootparis.fr/blog/classic-photo-booth-wahc-grand-palais",
+   "status": 200,
+   "final_url": "https://360shootparis.fr/blog/classic-photo-booth-wahc-grand-palais",
+   "robots": "",
+   "title": "Classic Photo Booth at the World Arabian Horse Championship",
+   "title_len": 59,
+   "description": "Our classic photo booth at the Grand Palais for the World Arabian Horse Championship: 658 photos, 239 emails collected and on-site printing.",
+   "description_len": 140,
+   "og_description": "Our classic photo booth at the Grand Palais for the World Arabian Horse Championship: 658 photos, 239 emails collected and on-site printing.",
+   "canonical": "https://360shootparis.fr/blog/classic-photo-booth-wahc-grand-palais",
+   "issues": []
+  }
+ ],
+ "with_issues": [
+  "https://360shootparis.fr/blog",
+  "https://360shootparis.fr/photo-booth-360",
+  "https://360shootparis.fr/classic-photo-booth",
+  "https://360shootparis.fr/black-and-white-photo-booth",
+  "https://360shootparis.fr/roaming-photo-booth",
+  "https://360shootparis.fr/photo-booth-ai",
+  "https://360shootparis.fr/trading-card-photo-booth",
+  "https://360shootparis.fr/enclosed-photo-booth",
+  "https://360shootparis.fr/photo-booth-in-paris",
+  "https://360shootparis.fr/design-options",
+  "https://360shootparis.fr/photo-booth-for-wedding",
+  "https://360shootparis.fr/photo-booth-for-a-party",
+  "https://360shootparis.fr/photo-booth-for-corporate-events",
+  "https://360shootparis.fr/event-photography-and-videography",
+  "https://360shootparis.fr/about-us",
+  "https://360shootparis.fr/scribble-booth-paris",
+  "https://360shootparis.fr/photo-booth-cannes",
+  "https://360shootparis.fr/photo-booth-lyon",
+  "https://360shootparis.fr/photo-booth-marseille",
+  "https://360shootparis.fr/location-photobooth-premium-a-paris",
+  "https://360shootparis.fr/photobooth-360-paris",
+  "https://360shootparis.fr/photobooth-classique-paris",
+  "https://360shootparis.fr/photobooth-noir-blanc-paris",
+  "https://360shootparis.fr/photobooth-mobile-paris",
+  "https://360shootparis.fr/photobooth-ia-paris",
+  "https://360shootparis.fr/photobooth-trading-card-paris",
+  "https://360shootparis.fr/cabine-photobooth-paris",
+  "https://360shootparis.fr/scribble-booth",
+  "https://360shootparis.fr/photobooth-paris",
+  "https://360shootparis.fr/a-propos",
+  "https://360shootparis.fr/photographe-videaste-evenementiel-paris",
+  "https://360shootparis.fr/photobooth-mariage-paris",
+  "https://360shootparis.fr/photobooth-soiree-anniversaire-paris",
+  "https://360shootparis.fr/photobooth-evenement-entreprise-paris",
+  "https://360shootparis.fr/photobooth-cannes",
+  "https://360shootparis.fr/photobooth-lyon",
+  "https://360shootparis.fr/photobooth-marseille",
+  "https://360shootparis.fr/blog/the-roaming-photobooth-why-the-best-event-photos-happen-when-you-stop-posing",
+  "https://360shootparis.fr/blog/the-enclosed-photobooth-how-a-sit-in-booth-brought-vintage-magic-to-a-chateau-wedding",
+  "https://360shootparis.fr/blog/custom-trading-cards-the-ai-photo-activation-that-turns-every-guest-into-a-collectible",
+  "https://360shootparis.fr/blog/how-international-event-agencies-and-dmcs-choose-a-photo-activation-partner-in-paris",
+  "https://360shootparis.fr/blog/planning-a-product-launch-or-brand-activation-in-paris-from-abroad-what-to-know-before-you-book",
+  "https://360shootparis.fr/blog/location-cabine-photo-a-paris-guide-complet-pour-choisir-la-bonne-option-en-2026",
+  "https://360shootparis.fr/blog/photobooth-entreprise-a-paris-le-guide-pour-choisir-la-bonne-animation-en-salon-professionnel-ou-seminaire",
+  "https://360shootparis.fr/blog/photobooth-vintage-a-paris-comment-un-photobooth-sur-mesure-a-transforme-un-mariage-au-chateau-de-champlatreux",
+  "https://360shootparis.fr/blog/trading-card-photobooth-a-paris-l-activation-qui-transforme-vos-invites-en-collectibles",
+  "https://360shootparis.fr/blog/enclosed-photo-booth-rental-in-paris-a-complete-guide-for-corporate-events-and-destination-weddings",
+  "https://360shootparis.fr/blog/soiree-de-fin-d-annee-entreprise-a-paris-3-evenements-3-approches-qui-ont-marque-les-esprits",
+  "https://360shootparis.fr/blog/animation-photobooth-entreprise-a-paris-etude-de-cas-crocs-photobooth-mobile-et-scribble-booth-combines",
+  "https://360shootparis.fr/blog/photo-booth-paris-the-complete-2026-guide-for-international-clients-planning-an-event",
+  "https://360shootparis.fr/blog/inside-nba-summer-house-paris-how-a-fully-wrapped-photo-booth-outperformed-every-other-activation-at-the-launch",
+  "https://360shootparis.fr/blog/a-pre-wedding-boat-party-in-paris-running-a-360-photo-booth-on-moving-water",
+  "https://360shootparis.fr/blog/expcon-paris-how-a-custom-photo-booth-helped-drive-425-leads-at-a-1-000-person-real-estate-conference",
+  "https://360shootparis.fr/blog/corporate-photo-booth-in-paris-how-to-choose-the-right-activation-for-a-trade-show-or-seminar",
+  "https://360shootparis.fr/blog/corporate-photo-booth-activation-in-paris-crocs-case-study-roaming-booth-and-scribble-booth-combined",
+  "https://360shootparis.fr/blog/nba-summer-house-paris-comment-un-photobooth-full-black-avec-toile-personnalisee-a-eclipse-toutes-les-autres-activations",
+  "https://360shootparis.fr/blog/expcon-paris-comment-une-cabine-photobooth-sur-mesure-a-genere-425-leads-pour-un-salon-immobilier-de-1000-personnes",
+  "https://360shootparis.fr/blog/une-soiree-pre-mariage-sur-la-seine-faire-tourner-un-photobooth-360-sur-l-eau",
+  "https://360shootparis.fr/blog/porsche-s-poissy-launch-how-a-360-photo-booth-turned-into-a-repeat-booking",
+  "https://360shootparis.fr/blog/global-real-estate-conference",
+  "https://360shootparis.fr/blog/a-golden-chateau-celebration",
+  "https://360shootparis.fr/blog/a-vip-launch-in-the-heart-of-paris",
+  "https://360shootparis.fr/blog/intimate-party-at-shangri-la-paris",
+  "https://360shootparis.fr/blog/a-launch-that-turned-into-a-lasting-partnership",
+  "https://360shootparis.fr/blog/a-pre-wedding-party-on-the-seine",
+  "https://360shootparis.fr/blog/corporate-holiday-party-in-paris-2-events-2-approaches-that-left-a-mark",
+  "https://360shootparis.fr/blog/the-best-photo-booth-experiences-in-paris-a-complete-guide",
+  "https://360shootparis.fr/blog/a-7-day-turnaround-in-cannes-how-armaf-s-360-photo-booth-activation-reached-their-own-official-account",
+  "https://360shootparis.fr/blog/an-outdoor-360-photo-booth-built-in-7-days-for-the-abm-experience-solutions-ax-awards-2026",
+  "https://360shootparis.fr/blog/a-wedding-photo-booth-at-chateau-de-villette-how-a-rear-screen-told-alice-matthew-s-love-story",
+  "https://360shootparis.fr/blog/conference-immobilier-internationale",
+  "https://360shootparis.fr/blog/mariage-dore-au-chateau",
+  "https://360shootparis.fr/blog/lancement-vip-au-coeur-de-paris",
+  "https://360shootparis.fr/blog/mariage-raffine-au-shangri-la-paris",
+  "https://360shootparis.fr/blog/un-lancement-devenu-partenariat-durable",
+  "https://360shootparis.fr/blog/soiree-pre-mariage-sur-la-seine",
+  "https://360shootparis.fr/blog/photobooth-360-cannes-armaf-tfwa",
+  "https://360shootparis.fr/blog/photobooth-360-exterieur-cannes-abm-ax-awards",
+  "https://360shootparis.fr/blog/photobooth-mariage-chateau-de-villette",
+  "https://360shootparis.fr/blog/photobooth-360-lancement-porsche-poissy",
+  "https://360shootparis.fr/blog/photobooth-classique-wahc-grand-palais"
+ ]
+}
